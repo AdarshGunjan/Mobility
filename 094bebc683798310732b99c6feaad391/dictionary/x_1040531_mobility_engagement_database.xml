@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="9296342a83f14710732b99c6feaad305" label="Engagement Database" max_length="40" name="x_1040531_mobility_engagement_database" type="collection">
+        <element label="Engagement Name" max_length="100" name="engagement_name" type="string"/>
+        <element attributes="ignore_filter_on_new=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element label="Client Name" max_length="32" name="client_name" reference="customer_account" type="reference"/>
+        <element label="Assignment Group" max_length="32" name="assignment_group" reference="sys_user_group" type="reference"/>
+        <element label="Coordination Country" max_length="32" name="coordination_country" reference="core_country" type="reference"/>
+        <element label="Engagement Code" max_length="40" name="engagement_code" type="string"/>
+        <element label="Standard Currency" max_length="32" name="standard_currency" reference="fx_currency" type="reference"/>
+        <element label="Domain" max_length="32" name="domain" type="domain_id"/>
+        <element label="Client Code from Mercury" max_length="40" name="client_code_from_mercury" type="string"/>
+        <element label="Active" max_length="40" name="active" type="boolean"/>
+        <element label="Catalog Type" max_length="32" name="catalog_type" reference="sc_catalog" type="reference"/>
+        <index name="index">
+            <element name="assignment_group"/>
+        </index>
+        <index name="index2">
+            <element name="catalog_type"/>
+        </index>
+        <index name="index3">
+            <element name="client_name"/>
+        </index>
+        <index name="index4">
+            <element name="coordination_country"/>
+        </index>
+        <index name="index5">
+            <element name="domain"/>
+        </index>
+        <index name="index6">
+            <element name="standard_currency"/>
+        </index>
+    </element>
+</database>
