@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="catalog_ui_policy_action">
+    <catalog_ui_policy_action action="INSERT_OR_UPDATE">
+        <catalog_item display_value="Mobility - Tax Payment and Refund process">ecb8bf8bc3520b108090304d050131a3</catalog_item>
+        <catalog_variable>IO:1cc4c4a5c3e2cb508090304d05013190</catalog_variable>
+        <cleared>false</cleared>
+        <disabled>ignore</disabled>
+        <field/>
+        <field_message/>
+        <field_message_type>none</field_message_type>
+        <mandatory>true</mandatory>
+        <order>100</order>
+        <sys_class_name>catalog_ui_policy_action</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-14 10:24:08</sys_created_on>
+        <sys_id>bc3b7000c3f603d08090304d05013184</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>next_action_date_refund_status</sys_name>
+        <sys_package display_value="Mobility" source="x_1040531_mobility">094bebc683798310732b99c6feaad391</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Mobility">094bebc683798310732b99c6feaad391</sys_scope>
+        <sys_update_name>catalog_ui_policy_action_bc3b7000c3f603d08090304d05013184</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-14 10:24:08</sys_updated_on>
+        <table/>
+        <ui_policy display_value="Make 'next_action_date_refund_status' mandatory if 'payment_received_date' is empty.">35aaf48cc3b603d08090304d0501317b</ui_policy>
+        <value/>
+        <value_action>ignore</value_action>
+        <variable>next_action_date_refund_status</variable>
+        <variable_set/>
+        <visible>true</visible>
+    </catalog_ui_policy_action>
+    <sys_translated_text action="delete_multiple" query="documentkey=bc3b7000c3f603d08090304d05013184"/>
+</record_update>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="question_choice">
+    <question_choice action="INSERT_OR_UPDATE">
+        <inactive>false</inactive>
+        <order>600</order>
+        <published_ref/>
+        <question display_value="Sub-Service Line">a70bd876c32e47908090304d05013115</question>
+        <sys_class_name>question_choice</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 10:58:22</sys_created_on>
+        <sys_id>10acdc3ac32e47908090304d0501317c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Short Term Business Travellers</sys_name>
+        <sys_package display_value="Mobility" source="x_1040531_mobility">094bebc683798310732b99c6feaad391</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Mobility">094bebc683798310732b99c6feaad391</sys_scope>
+        <sys_update_name>question_choice_10acdc3ac32e47908090304d0501317c</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 10:58:22</sys_updated_on>
+        <text>Short Term Business Travellers</text>
+        <value>Short Term Business Travellers</value>
+    </question_choice>
+    <fx_price action="delete_multiple" query="id=10acdc3ac32e47908090304d0501317c"/>
+</record_update>

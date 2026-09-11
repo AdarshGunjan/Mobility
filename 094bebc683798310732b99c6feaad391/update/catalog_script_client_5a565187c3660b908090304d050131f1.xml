@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="catalog_script_client">
+    <catalog_script_client action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <applies_catalog>false</applies_catalog>
+        <applies_extended>false</applies_extended>
+        <applies_req_item>false</applies_req_item>
+        <applies_sc_task>true</applies_sc_task>
+        <applies_target_record>false</applies_target_record>
+        <applies_to>item</applies_to>
+        <cat_item display_value="Mobility - Tax Payment and Refund process">ecb8bf8bc3520b108090304d050131a3</cat_item>
+        <cat_variable>IO:055fb391c3a2cb508090304d050131ad</cat_variable>
+        <condition/>
+        <description/>
+        <field/>
+        <global>true</global>
+        <isolate_script>true</isolate_script>
+        <messages/>
+        <name>clelr value onchange GCO Currency</name>
+        <order/>
+        <published_ref/>
+        <script><![CDATA[function onChange(control, oldValue, newValue, isLoading) {
+    if (isLoading) {
+        return;
+    }
+
+    //Type appropriate comment here, and begin script below
+    if (newValue == '') {
+
+        g_form.clearValue('exchnage_rate');
+        g_form.clearValue('amount_in_gco_currency');
+
+    }
+}
+// Clear value Exchange Rate, Amount in GCO Currency onchange of GCO Currency.]]></script>
+        <sys_class_name>catalog_script_client</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-11 09:48:18</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>5a565187c3660b908090304d050131f1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>clelr value onchange GCO Currency</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Mobility" source="x_1040531_mobility">094bebc683798310732b99c6feaad391</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Mobility">094bebc683798310732b99c6feaad391</sys_scope>
+        <sys_update_name>catalog_script_client_5a565187c3660b908090304d050131f1</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-11 09:48:18</sys_updated_on>
+        <table/>
+        <type>onChange</type>
+        <ui_type>10</ui_type>
+        <va_supported>true</va_supported>
+        <variable_set/>
+        <view/>
+    </catalog_script_client>
+</record_update>

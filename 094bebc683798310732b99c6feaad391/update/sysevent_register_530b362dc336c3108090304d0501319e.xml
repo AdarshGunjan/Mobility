@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sysevent_register">
+    <sysevent_register action="INSERT_OR_UPDATE">
+        <caller_access/>
+        <derived_priority>100</derived_priority>
+        <description/>
+        <event_name>x_1040531_mobility.mobility_create_RITM_</event_name>
+        <fired_by>Business Rule - Mobility Tax Payment create Notify</fired_by>
+        <priority>100</priority>
+        <queue/>
+        <suffix>mobility_create_RITM_Tax_Payment</suffix>
+        <sys_class_name>sysevent_register</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-19 11:35:27</sys_created_on>
+        <sys_id>530b362dc336c3108090304d0501319e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1040531_mobility.mobility_create_RITM_</sys_name>
+        <sys_package display_value="Mobility" source="x_1040531_mobility">094bebc683798310732b99c6feaad391</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Mobility">094bebc683798310732b99c6feaad391</sys_scope>
+        <sys_update_name>sysevent_register_530b362dc336c3108090304d0501319e</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-19 11:35:27</sys_updated_on>
+        <table/>
+    </sysevent_register>
+</record_update>

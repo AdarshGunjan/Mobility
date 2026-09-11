@@ -1,0 +1,286 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <active>true</active>
+        <api_name>x_1040531_mobility.TaxPaymentandRefundUtils</api_name>
+        <caller_access/>
+        <client_callable>true</client_callable>
+        <description/>
+        <mobile_callable>false</mobile_callable>
+        <name>TaxPaymentandRefundUtils</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[var TaxPaymentandRefundUtils = Class.create();
+TaxPaymentandRefundUtils.prototype = Object.extendsObject(global.AbstractAjaxProcessor, {
+
+    createRITM: function() {
+        var createRitm = new GlideRecord('u_eymp');
+        createRitm.addEncodedQuery('u_tax_payment_and_refund_checked=false^ORu_teq_checked=false');
+        createRitm.query();
+        while (createRitm.next()) {
+            if (createRitm.u_case_type == 'Tax Reconciliation' && createRitm.u_field_label == 'Case delivered to employee' && !(createRitm.u_teq_checked)) {
+                //create teq catalog and update the RITM number and teq checked as true
+                var cart = new Cart();
+                var item = cart.addItem('6afd1fc78700c310c6bb31980cbb3534');
+                cart.setVariable(item, 'account', createRitm.u_client_name);
+                cart.setVariable(item, 'u_employee_name', createRitm.u_employee_first_name + ' ' + createRitm.u_employee_last_name);
+                cart.setVariable(item, 'u_profile_id', createRitm.u_profile_id);
+                cart.setVariable(item, 'u_employee_id', createRitm.u_employee_id);
+                cart.setVariable(item, 'u_travel_pathway_display_number', createRitm.u_travel_pathway_display_number);
+                cart.setVariable(item, 'u_policy_type', createRitm.u_policy_type);
+                cart.setVariable(item, 'u_home_country', createRitm.u_travel_pathway_home_country);
+                cart.setVariable(item, 'u_host_country', createRitm.u_travel_pathway_destination_country);
+                cart.setVariable(item, 'u_client_entity', createRitm.u_client_entity);
+                cart.setVariable(item, 'u_vip_status', createRitm.u_vip_status);
+                cart.setVariable(item, 'u_grade', createRitm.u_grade);
+                cart.setVariable(item, 'u_travel_pathway_start_date', createRitm.u_travel_pathway_start_date);
+                cart.setVariable(item, 'u_travel_pathway_end_date', createRitm.u_travel_pathway_end_date);
+                cart.setVariable(item, 'u_tax_year', createRitm.u_tax_year);
+                cart.setVariable(item, 'u_original_or_revised', createRitm.u_original_or_revised);
+                var requestSysId = cart.placeOrder();
+                createRitm.u_teq_checked = true;
+                var ritm = new GlideRecord('sc_req_item');
+                ritm.addQuery('request', requestSysId.sys_id);
+                ritm.query();
+                if (ritm.next()) {
+                    createRitm.u_ritm_number = ritm.sys_id;
+                    ritm.requested_for = 'ab3d238787ac8f149b6c2f89cebb35de';
+                    ritm.opened_by = 'ab3d238787ac8f149b6c2f89cebb35de';
+                    ritm.update();
+                }
+                //createRitm.u_ritm_number = requestSysId.number;
+                createRitm.update();
+                //gs.print(cartDetails.number);
+            } else if (createRitm.u_case_type == 'Tax Reconciliation' && createRitm.u_field_label != 'Case delivered to employee') {
+                //update teq checked as true
+                createRitm.u_teq_checked = true;
+                createRitm.update();
+            } else if (createRitm.u_case_type == 'Annual Tax Filing' && createRitm.u_field_label == 'Case delivered to employee') {
+                var createRitm1 = new GlideRecord('u_eymp');
+                createRitm1.addEncodedQuery('u_tax_payment_and_refund_checked=false^u_case_type=Tax Reconciliation^u_tax_year=' + createRitm.u_tax_year + '^u_profile_id=' + createRitm.u_profile_id);
+                createRitm1.query();
+                if (createRitm1.next()) {
+                    //create payment and refund catalog and update the RITM number and payment and refund checked as true
+                    var cart = new Cart();
+                    var item = cart.addItem('e9af9b0f8700c310c6bb31980cbb35d8');
+                    cart.setVariable(item, 'account', createRitm.u_client_name);
+                    cart.setVariable(item, 'u_employee_name', createRitm.u_employee_first_name + ' ' + createRitm.u_employee_last_name);
+                    cart.setVariable(item, 'u_profile_id', createRitm.u_profile_id);
+                    cart.setVariable(item, 'u_employee_id', createRitm.u_employee_id);
+                    cart.setVariable(item, 'u_travel_pathway_display_number', createRitm.u_travel_pathway_display_number);
+                    cart.setVariable(item, 'u_policy_type', createRitm.u_policy_type);
+                    cart.setVariable(item, 'u_home_country', createRitm.u_travel_pathway_home_country);
+                    cart.setVariable(item, 'u_host_country', createRitm.u_travel_pathway_destination_country);
+                    cart.setVariable(item, 'u_client_entity', createRitm.u_client_entity);
+                    cart.setVariable(item, 'u_vip_status', createRitm.u_vip_status);
+                    cart.setVariable(item, 'u_grade', createRitm.u_grade);
+                    cart.setVariable(item, 'u_travel_pathway_start_date', createRitm.u_travel_pathway_start_date);
+                    cart.setVariable(item, 'u_travel_pathway_end_date', createRitm.u_travel_pathway_end_date);
+                    cart.setVariable(item, 'u_tax_year', createRitm.u_tax_year);
+                    cart.setVariable(item, 'u_original_or_revised', createRitm.u_original_or_revised);
+                    var requestSysId = cart.placeOrder();
+                    createRitm.u_tax_payment_and_refund_checked = true;
+                    var ritm = new GlideRecord('sc_req_item');
+                    ritm.addQuery('request', requestSysId.sys_id);
+                    ritm.query();
+                    if (ritm.next()) {
+                        createRitm.u_ritm_number = ritm.sys_id;
+                        ritm.requested_for = 'ab3d238787ac8f149b6c2f89cebb35de';
+                        ritm.opened_by = 'ab3d238787ac8f149b6c2f89cebb35de';
+                        ritm.update();
+                    }
+                    //createRitm.u_ritm_number = requestSysId.number;
+                    createRitm.update();
+                    createRitm1.u_tax_payment_and_refund_checked = true;
+                    createRitm1.update();
+                }
+                createRitm.u_teq_checked = true;
+                createRitm.update();
+            } else if (createRitm.u_case_type == 'Annual Tax Filing' && createRitm.u_field_label != 'Case delivered to employee') {
+                var createRitm1 = new GlideRecord('u_eymp');
+                createRitm1.addEncodedQuery('u_tax_payment_and_refund_checked=false^u_case_type=Tax Reconciliation^u_case_service_period=' + createRitm.u_case_service_period + '^u_profile_id=' + createRitm.u_profile_id);
+                createRitm1.query();
+                if (createRitm1.next()) {
+                    //update the payment and refund checked as true
+                    createRitm.u_tax_payment_and_refund_checked = true;
+                    createRitm.update();
+                    createRitm1.u_tax_payment_and_refund_checked = true;
+                    createRitm1.update();
+                }
+                createRitm.u_teq_checked = true;
+                createRitm.update();
+            }
+        }
+    },
+
+    populateDataFromEngagementDatabase: function() {
+
+        var clientName = this.getParameter('sysparm_clientName');
+        var result = {};
+        var engData = new GlideRecord('u_engagement_database');
+        engData.addQuery('u_client_accounts_name', clientName);
+        engData.query();
+        if (engData.next()) {
+            result.name = engData.getValue('u_engagement_name');
+            result.code = engData.getValue('u_engagement_code');
+            result.country = engData.getDisplayValue('u_coordination_country');
+        }
+        return JSON.stringify(result);
+    },
+    currencyConverter: function() { // Aded as part of story no. 7082465 - Tax payment and refund process management by Adarsh
+        var amount = parseFloat(this.getParameter('sysparm_amount'));
+        var fromCurrency = this.getParameter('sysparm_from_currency');
+        var toCurrency = this.getParameter('sysparm_to_currency');
+
+        var converter = new sn_currency.GlideCurrencyConverter();
+        converter.setAmount(amount);
+        converter.setFromCurrency(fromCurrency);
+        converter.setToCurrency(toCurrency);
+        var exchangeValue = converter.convert();
+        var result = {
+            convertedAmount: exchangeValue.getAmount(),
+            exchangeRate: exchangeValue.getRate()
+        };
+        return JSON.stringify(result);
+    },
+
+    notifyOnTask2: function() {
+        var sysID = this.getParameter('sysparm_sys_id');
+        var clientName = this.getParameter('sysparm_client_name');
+        var users = [];
+
+        var grp = new GlideRecord('sys_user_group');
+        grp.addQuery('name', 'CONTAINS', 'Client');
+        grp.addQuery('name', 'CONTAINS', clientName);
+        grp.addQuery('name', 'CONTAINS', 'Global');
+        grp.query();
+        if (grp.next()) {
+            var grMember = new GlideRecord('sys_user_grmember');
+            grMember.addQuery('group', grp.sys_id);
+            grMember.query();
+            while (grMember.next()) {
+                users.push(grMember.user.toString());
+            }
+
+            var geTask = new GlideRecord('sc_task');
+            geTask.get(sysID);
+            gs.eventQueue(
+                'mobility_tax_payment_task2_notify',
+                geTask,
+                users.join(','),
+                grp.name
+            );
+        }
+
+    },
+
+    notifyRefundRecoveryGroup: function(taskId) { //to fetch group members from group and fire event
+       
+        // var ritm1 = taskId.request_item.sys_id;
+		// var ritm2 = taskId.request_item;
+        var taskGR = new GlideRecord('sc_task');
+        if (taskGR.get(taskId.sys_id)) {
+
+
+
+
+            var ritm = taskGR.request_item.getRefRecord();
+           
+            var clientName = ritm.variables.account.getDisplayValue();
+            var countryName = ritm.variables.u_home_country.toString();
+            var users = [];
+
+            var grp = new GlideRecord('sys_user_group');
+            grp.addQuery('name', 'NOT LIKE', 'payroll');
+            grp.addQuery('name', 'CONTAINS', clientName);
+            grp.addQuery('name', 'CONTAINS', countryName);
+            grp.query();
+
+            if (grp.next()) {
+
+
+                var grMember = new GlideRecord('sys_user_grmember');
+                grMember.addQuery('group', grp.sys_id);
+				grMember.queryNoDomain();
+                while (grMember.next()) {
+                    users.push(grMember.user.toString());
+                }
+
+                gs.eventQueue(
+                    'mobility_tax_refund_task5',
+                    taskGR,
+                    users.join(','),
+                    ''
+                );
+            }
+        }
+    },
+
+	notifyRefundRecoveryGroup1: function(taskId) { //to fetch group members from group and fire event
+       
+        // var ritm1 = taskId.request_item.sys_id;
+		// var ritm2 = taskId.request_item;
+        var taskGR = new GlideRecord('sc_task');
+        if (taskGR.get(taskId.sys_id)) {
+
+
+
+
+            var ritm = taskGR.request_item.getRefRecord();
+           
+            var clientName = ritm.variables.account.getDisplayValue();
+            var countryName = ritm.variables.u_home_country.toString();
+            var users = [];
+
+            var grp = new GlideRecord('sys_user_group');
+            grp.addQuery('name', 'NOT LIKE', 'payroll');
+            grp.addQuery('name', 'CONTAINS', clientName);
+            grp.addQuery('name', 'CONTAINS', countryName);
+            grp.query();
+
+            if (grp.next()) {
+
+
+                var grMember = new GlideRecord('sys_user_grmember');
+                grMember.addQuery('group', grp.sys_id);
+				grMember.queryNoDomain();
+                while (grMember.next()) {
+                    users.push(grMember.user.toString());
+                }
+
+                gs.eventQueue( 'mobility_tax_refund_task5_every48_hrs',taskGR,users.join(','),'');
+            }
+        }
+    },
+
+	
+ getRitmCreatedDate: function() {
+
+        var taskSysId = this.getParameter('sysparm_task_id');
+
+        var taskGR = new GlideRecord('sc_task');
+        if (!taskGR.get(taskSysId)) {
+            return '';
+        }
+
+        return taskGR.request_item.sys_created_on.toString();
+    },
+
+
+
+
+    type: 'TaxPaymentandRefundUtils'
+});]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 14:40:52</sys_created_on>
+        <sys_id>c75fcdb2c3e287908090304d05013162</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>TaxPaymentandRefundUtils</sys_name>
+        <sys_package display_value="Mobility" source="x_1040531_mobility">094bebc683798310732b99c6feaad391</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Mobility">094bebc683798310732b99c6feaad391</sys_scope>
+        <sys_update_name>sys_script_include_c75fcdb2c3e287908090304d05013162</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-04 12:35:50</sys_updated_on>
+    </sys_script_include>
+</record_update>

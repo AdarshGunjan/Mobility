@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="catalog_ui_policy_action">
+    <catalog_ui_policy_action action="INSERT_OR_UPDATE">
+        <catalog_item display_value="Mobility - Tax Payment and Refund process">ecb8bf8bc3520b108090304d050131a3</catalog_item>
+        <catalog_variable>IO:171348a1c3e2cb508090304d050131bd</catalog_variable>
+        <cleared>false</cleared>
+        <disabled>ignore</disabled>
+        <field/>
+        <field_message/>
+        <field_message_type>none</field_message_type>
+        <mandatory>true</mandatory>
+        <order>100</order>
+        <sys_class_name>catalog_ui_policy_action</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-14 10:43:18</sys_created_on>
+        <sys_id>1a9f7088c3f603d08090304d05013160</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>refund_amount_due</sys_name>
+        <sys_package display_value="Mobility" source="x_1040531_mobility">094bebc683798310732b99c6feaad391</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Mobility">094bebc683798310732b99c6feaad391</sys_scope>
+        <sys_update_name>catalog_ui_policy_action_1a9f7088c3f603d08090304d05013160</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-14 10:43:18</sys_updated_on>
+        <table/>
+        <ui_policy display_value="Making Refund amount due&amp; Estimated refund due date Mandatory.">949f7c48c3f603d08090304d050131ce</ui_policy>
+        <value/>
+        <value_action>ignore</value_action>
+        <variable>refund_amount_due</variable>
+        <variable_set/>
+        <visible>ignore</visible>
+    </catalog_ui_policy_action>
+    <sys_translated_text action="delete_multiple" query="documentkey=1a9f7088c3f603d08090304d05013160"/>
+</record_update>

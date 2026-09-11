@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="catalog_script_client">
+    <catalog_script_client action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <applies_catalog>false</applies_catalog>
+        <applies_extended>false</applies_extended>
+        <applies_req_item>false</applies_req_item>
+        <applies_sc_task>true</applies_sc_task>
+        <applies_target_record>false</applies_target_record>
+        <applies_to>item</applies_to>
+        <cat_item display_value="Mobility - Tax Payment and Refund process">ecb8bf8bc3520b108090304d050131a3</cat_item>
+        <cat_variable>IO:f7ea4670c36287508090304d05013129</cat_variable>
+        <condition/>
+        <description/>
+        <field/>
+        <global>true</global>
+        <isolate_script>true</isolate_script>
+        <messages/>
+        <name>clear value onchng Settlement Type</name>
+        <order/>
+        <published_ref/>
+        <script><![CDATA[function onChange(control, oldValue, newValue, isLoading) {
+    if (isLoading || newValue == '') {
+        return;
+    }
+
+    //Type appropriate comment here, and begin script below
+    g_form.clearValue('is_this_an_assessment_country');
+    g_form.clearValue('is_assessment_received');
+    g_form.clearValue('select_next_action_date_for_assessment');
+
+    var setype = g_form.getValue('settlement_type');
+    if (setype == 'payment_form' || setype == 'refund_form') {
+        g_form.setDisplay('is_this_an_assessment_country', true);
+        g_form.setMandatory('is_this_an_assessment_country', true);
+    }
+	else{
+		g_form.setMandatory('is_this_an_assessment_country', false);
+		g_form.setDisplay('is_this_an_assessment_country', false);
+	}
+}
+// Clearing the value of related field onchange of "settlement type"]]></script>
+        <sys_class_name>catalog_script_client</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-11 09:42:16</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>caf41d07c3660b908090304d050131cc</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>clear value onchng Settlement Type</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Mobility" source="x_1040531_mobility">094bebc683798310732b99c6feaad391</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Mobility">094bebc683798310732b99c6feaad391</sys_scope>
+        <sys_update_name>catalog_script_client_caf41d07c3660b908090304d050131cc</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-11 09:42:16</sys_updated_on>
+        <table/>
+        <type>onChange</type>
+        <ui_type>10</ui_type>
+        <va_supported>true</va_supported>
+        <variable_set/>
+        <view/>
+    </catalog_script_client>
+</record_update>

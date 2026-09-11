@@ -1,0 +1,1433 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=3083000,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <display_name_after_preview/>
+        <flow_priority>MEDIUM</flow_priority>
+        <generation_source/>
+        <internal_name>tax_equalization_teq_flow</internal_name>
+        <label_cache>[{"name":"e0fe7521-b16e-49f0-b3c2-0635187d189b.need_clarification","label":"6 - Get Catalog Variables➛need_clarification","reference":"fx_currency","reference_display":"Currency","type":"boolean","base_type":"boolean","usedInstances":{"30017e43-c4f1-4ddf-b6da-6de99cc59af6":["condition"],"7b9624ce-58b3-46e0-8b91-133862ed28d2":["condition"]},"attributes":{"catalogType":"7","catalogTypeLabel":"CheckBox"}},{"name":"e0fe7521-b16e-49f0-b3c2-0635187d189b.note","label":"6 - Get Catalog Variables➛note","reference":"fx_currency","reference_display":"Currency","type":"multi_small","base_type":"multi_small","usedInstances":{"9838deda-b74f-4f77-8e7f-54e8b3cb36e9":["latest_notes-0"]},"attributes":{"catalogType":"2","catalogTypeLabel":"Multi Line Text"}},{"name":"Service Catalog_1.request_item","label":"Trigger - Service Catalog➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","usedInstances":{"8ebadc27-8ad3-4782-9a95-407fbb9e700d":["requested_item"],"84899258-2880-42f2-a5e5-4c13c6caf8ea":["ah_requested_item"],"009916ff-8d00-44e0-8d72-72f0ae5b5482":["ah_requested_item"],"e0fe7521-b16e-49f0-b3c2-0635187d189b":["requested_item"],"007243d3-acef-473b-ab5d-bc4c7664797b":["record"],"5b7d146b-8a97-4a71-b297-34b3a7f32cfa":["ritm"],"890f5518-2d8b-4155-866e-c6a40e3699e3":["ah_requested_item"],"40ed2b30-a7a1-481f-a7f4-40ef016e00de":["record"],"763f4bfc-c336-4f8b-b8bd-28b6cfa30913":["ritm"]},"attributes":{"default_search_field":"number"}},{"name":"flow_variable.latest_notes","label":"Flow Variables➛Latest Notes","type":"string","base_type":"string","usedInstances":{"009916ff-8d00-44e0-8d72-72f0ae5b5482":["work_notes"],"007243d3-acef-473b-ab5d-bc4c7664797b":["work_notes"]},"attributes":{"sourceUiUniqueId":"","sourceType":"","sourceId":"","uiUniqueId":"f096c79b-4594-41a4-a821-5fae5fea5047"}}]</label_cache>
+        <master_snapshot>295b69bec3a687908090304d0501319d</master_snapshot>
+        <master_snapshot_digest/>
+        <name>Tax Equalization (TEQ) flow</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id>e25ba9bec3a687908090304d050131cd</remote_trigger_id>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>published</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 15:50:05</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>089f5936c36687908090304d05013183</sys_id>
+        <sys_mod_count>37</sys_mod_count>
+        <sys_name>Tax Equalization (TEQ) flow</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Mobility" source="x_1040531_mobility">094bebc683798310732b99c6feaad391</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Mobility">094bebc683798310732b99c6feaad391</sys_scope>
+        <sys_update_name>sys_hub_flow_089f5936c36687908090304d05013183</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 16:41:35</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+        <version_record>df5b2dbec3a687908090304d05013115</version_record>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=089f5936c36687908090304d05013183"/>
+    <sys_variable_value action="delete_multiple" query="document_key=089f5936c36687908090304d05013183"/>
+    <sys_flow_catalog_trigger action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <catalog_item/>
+        <name/>
+        <published_version/>
+        <run_flow_in>background</run_flow_in>
+        <sys_class_name>sys_flow_catalog_trigger</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 16:41:35</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>e25ba9bec3a687908090304d050131cd</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 16:41:35</sys_updated_on>
+        <trigger_definition/>
+    </sys_flow_catalog_trigger>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=089f5936c36687908090304d05013183"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=089f5936c36687908090304d05013183"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=089f5936c36687908090304d05013183^sys_idNOT IN489f5936c36687908090304d05013185"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>089f5936c36687908090304d05013183</id>
+        <name>Tax Equalization (TEQ) flow</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 15:50:05</sys_created_on>
+        <sys_id>489f5936c36687908090304d05013185</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 15:50:05</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=489f5936c36687908090304d05013185"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=089f5936c36687908090304d05013183^sys_idNOT IN64af9d36c36687908090304d050131bc,fcafdd36c36687908090304d05013107"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>default_search_field=number,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=reference,uiTypeLabel=Reference</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>request_item</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Reference">reference</internal_type>
+        <label>Request Item</label>
+        <mandatory>true</mandatory>
+        <max_length>32</max_length>
+        <model display_value="Tax Equalization (TEQ) flow">089f5936c36687908090304d05013183</model>
+        <model_id>089f5936c36687908090304d05013183</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_089f5936c36687908090304d05013183</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference display_value="" name="sc_req_item">sc_req_item</reference>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 15:50:23</sys_created_on>
+        <sys_id>64af9d36c36687908090304d050131bc</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Mobility">094bebc683798310732b99c6feaad391</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 16:03:46</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=64af9d36c36687908090304d050131bc"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value>sc_req_item</default_value>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="Tax Equalization (TEQ) flow">089f5936c36687908090304d05013183</model>
+        <model_id>089f5936c36687908090304d05013183</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_089f5936c36687908090304d05013183</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 15:50:24</sys_created_on>
+        <sys_id>fcafdd36c36687908090304d05013107</sys_id>
+        <sys_mod_count>11</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Mobility">094bebc683798310732b99c6feaad391</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 16:41:27</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=fcafdd36c36687908090304d05013107"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=089f5936c36687908090304d05013183"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=089f5936c36687908090304d05013183"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=089f5936c36687908090304d05013183^sys_idNOT IN44af5d36c36687908090304d0501317b"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Tax Equalization (TEQ) flow">089f5936c36687908090304d05013183</flow>
+        <generation_source/>
+        <name>Service Catalog</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 15:50:21</sys_created_on>
+        <sys_id>44af5d36c36687908090304d0501317b</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 16:17:41</sys_updated_on>
+        <trigger_definition display_value="Service Catalog">c43a1011c36813002841b63b12d3ae15</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/61T32vbMBD+V4KeNvDATtZm8dsYFALdCk3Xl1KMIp0SMVlyJdmtF/q/7y62k7TzxqB70/38vrv7dLdjhq/BsJxd13ZyYdzjZGlZwrSN4C03N20FGBRbpwWgv3tc6hBZfrdjagUPNVgM5R+yhKlbbmrKX3PxY+NdbSXWqMsTCEUQ2k6OGZN3EhSvTXxPucuSb6gDvVdgQESQLFfcBEDP93BqfdUhaLvpHc/Jn/ko5+HvfF5mvIHFfcJKbiWPzrfHJO/KGygrwyMcnM5L8CzP0jRhDRFdtWEpO1TLS8L3tS2IYaHpKE0/DT6lDtisvT16xFYb6cHiXZBCxT12iNR/9yqkCeI8XaRiPl3M59N0NktTdbZWQgkx/5Sl59nZAhuOC2OUWHylktPJ4CmClScL+307Hri8subo2KL8uqlK/hT0T2z+MaU8Bb67LsUOZtFvY1gEsQh7fZp/V14zJt1+kJS0NdbrhWqaMbENqyBd9Ghf/j/B7M0Ep0SwW91VFbVDsbAZnZavDdWENnQH9yCwpIhebzZYiEXO1KX9NqaLnv2JSuuA14KKFEEnHr7Hauser4dzXmi7p9QHjRPcHCweEXldR9rfjnHZcKwgRUePGM97VRQPNVXs/8mAVewnooQgvK7iZxF1A4dP+wt8tA/9CQUAAA==</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>service_catalog</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=089f5936c36687908090304d05013183^sys_idNOT IN05656132c3a687908090304d0501312c,0878a13ac3a687908090304d0501316f,4666e5f2c3a687908090304d050131b0,6f1b21bec3a687908090304d050131f3,974021b2c36687908090304d0501317d,9acf1576c36687908090304d05013136,9cb8e93ac3a687908090304d050131d5,b30aa9fac3a687908090304d05013175,b4472576c3a687908090304d050131e4"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Create Catalog Task">af51fd0e73141300612c273ffff6a785</action_type>
+        <action_type_parent display_value="Create Catalog Task">f597c41073081300612c273ffff6a767</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Tax Equalization (TEQ) flow">089f5936c36687908090304d05013183</flow>
+        <generation_source/>
+        <order>5</order>
+        <parent_ui_id>7b9624ce-58b3-46e0-8b91-133862ed28d2</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 16:15:32</sys_created_on>
+        <sys_id>05656132c3a687908090304d0501312c</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="Mobility">094bebc683798310732b99c6feaad391</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 16:28:51</sys_updated_on>
+        <ui_id>009916ff-8d00-44e0-8d72-72f0ae5b5482</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1YS2/jNhD+K4ROLeB1JSt+xLc2aYAedrfYLNLDZivQ0igmQolakrKTGvnvHVKULUe2YiRugCD1zUMO5/V9Q46+rTyWeFOPpsMgTXwYh8FJEPr+KBjEg3GY4m9Ex5OJ1/NymoHZOY80nXGI7P+et6C8NHIVo1zdoiRhquD0/qq1EM8ZTyTk3vTb955XUIknaJDedPVoSd8XEHE6A476X4018qmydqizO5X3RGCsoXhLJmRiHPN7HtxpyBNAuynlCnpeRvOEaiHv1xIJNPmc841gznKNJ3pm851i/+DxE9/sSwFjjKFaW/+NXMYqcTwXLIbPhWYiryTWM7coeJnln6pATK4hpSXX7Vy7hfN9tSgVmoXChGZ8dY6nl3Ox/FL7dcFymwW3yEVM+fof1VqyWalBmfoBhwwPijJaFCy/iQopFswqo8tZ/4bjn37KxRKNKnaT92ls4utjJmn/AuXnVnxFJTPBfsRjUBmtcKNj3UaxMmWSpQWCQqlkRZ0b65X3YLMa/SiNo1V+XIhRlUzcUKn9ivYX4KJ56DkajMMuZFF/C0QSfpSgNCQR05A1qLBaXYJcYBHJGYbHxU0U9N1mu/Xhoc2SZ9NjXa2aHQfEsNF1EZA/qgg6gnMskQ1zjiRBN0lMwQ7jSDjY5giWHd2oHdhFl1YALyHP22GFwERGiRRF4YKzpHgp+MNxJ3BGW/hQcyG1cdseaLK9wf8XWDBYEoQAQRHDaIA4PLWB3735eZy4xCLkNzUhDohrrWiiIudbUXXH7GihaouOE4OjXRzBwPdf5e54K/B/cY/vhkO8VfKUAU9UA9uN6l+Xvh8mZyIrOGKSIIIE4tjYxI6lptfyOv9AHLwT0JRxZWGeCpkRe54iqpxlTJsGRhVBeGsiUqLnawr0q1POuFCAcqqJub/N5mvPChNSO5Bce0Rggawqk7DmE7pq7ZaFIRf6IIFkFFP/91LI2ygXKKxiWa1sNRYu4X1u9utqx65L630n45nPWUAPTZOrktg7GJT1ARc1JHegtH7KOhvRwtlwXSk8WlcaDVtdafO23NWc3EuIfK1HgWM2quqJ8cb6FMuLUqv+9jTyRO9KO2EyG2yhYkmZbnSuoM1f95Z+JpBR+ZcL++zuHexdrfxX5VvLWQfgmRAcaL5B7snRkHvyKpepy+zuKcwtvovb9glMND4srJtW7IamR1MV+MM08EdJHNJRPBv6E//UD/2TxB/6QYg22vD+KGaMM31PPmDbuSO/myCYqu6AP6WIQanjjV0HBNq6AuqmuD197UvE/glseDR27BjB0IuuEexRDO/hBYqIn5uvEkBlPD/W9DWedeKn8f2qhkX9Mmk+T4NwMBnGKY1DoCfj00ckCf2pqWQkbHmiHJa9UzoZB3sVRvBYoc2y1zD5zDGQl2pOfivjW9Drh9bTaa7Va2RfNfLcUYJ6EjRGZ7VNR9DR/+PgynyyS7GvYRo2ecP6gk2K+4DX++8oK0qJ+akT0MZYRU5cWqYb/3762QAnj3mZQJRhephszAQKdOOTpElXwzGQ0VJW1l/YIr7/C2me1PSmFwAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=05656132c3a687908090304d0501312c"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Reset variable - Need Clarification">af54adbec36687908090304d0501314f</action_type>
+        <action_type_parent display_value="Reset variable - Need Clarification">d3632d3ec36687908090304d05013165</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Tax Equalization (TEQ) flow">089f5936c36687908090304d05013183</flow>
+        <generation_source/>
+        <order>4</order>
+        <parent_ui_id>7b9624ce-58b3-46e0-8b91-133862ed28d2</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 16:28:51</sys_created_on>
+        <sys_id>0878a13ac3a687908090304d0501316f</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="Mobility">094bebc683798310732b99c6feaad391</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 16:41:27</sys_updated_on>
+        <ui_id>5b7d146b-8a97-4a71-b297-34b3a7f32cfa</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/42SXWvbMBSG/0rRtWPsOE7j3I2NQmBdYe16U4o5ko4TgSy5kpw2C/nvO7JNGpZd7PJ8vee8j/RyZEqyNcPbcgGSoyiWy9Vtla2yKiuyhczKLC/ysmQJM9AidToVWor2oPsYHo+P6PZK4M1XCKDtts5Th289+lCrgO3pRM1S+U7D4XmaoYzYKS0dGrZ+eU1YB47EAzq2Pv5VCocOaw0cNQ3+xAapIpAU/vfs8+zm6f7KRVSP0YWudTLekScMPwIaibSnAe0xYS0YCcG6wznjEOSD0Z+JnTJhdNjCh1e/Sb2YJxcL1syLmgANcNhFpZ4gDTYHfihvNmOT2Fki/NAFZc2oHoDrazFhdd+aH6PFyB0b6HW44N57WoRd9BUPna5uHnf2/Qz3TpkBwVTUVoA+RxCCU7wP6ONb9erpmuCY/P6PN0ONLe2tW+g6ZbZ15+xeDbvo9DbdagrSRtt3utGrrUlBRMspUYf0jvLfhvQzOBX935MMDceNv4wiZpv4J3hVlCX9htmKV3K24FzMOF9UMwlczOdznuOyYaeBfP3WR2sjqglKPSKmBi+c6sIXOmGPk//T6x/N5e62MQMAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=0878a13ac3a687908090304d0501316f"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Get Catalog Variables">330ba3abc31013002841b63b12d3aee8</action_type>
+        <action_type_parent display_value="Get Catalog Variables">22f0b88cc3c632002841b63b12d3aeff</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Tax Equalization (TEQ) flow">089f5936c36687908090304d05013183</flow>
+        <generation_source/>
+        <order>6</order>
+        <parent_ui_id>7b9624ce-58b3-46e0-8b91-133862ed28d2</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 16:19:59</sys_created_on>
+        <sys_id>4666e5f2c3a687908090304d050131b0</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="Mobility">094bebc683798310732b99c6feaad391</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 16:41:27</sys_updated_on>
+        <ui_id>e0fe7521-b16e-49f0-b3c2-0635187d189b</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VUTW/bMAz9K4bPWSDHzUdz21eBHboOTdFLUQiyTCfCZMuV5KRZkP8+ypaTNF3SoGiHATuaJsX3Hvl4twpFGo7DJCMJi1nC44hEMSG90VmUDOIk6qUxA2BhJyxYDpip4aECYyGlwkKO8TmTlfuxWk1AzwWH4DOzTKopjbo+uU5drzE5FaaUbHnrazDCZ0KmGopwfHffCUumsY0FHY5Xe7/ssgQqWQISC68hA/zDAV84lUBbO6mSXFhkEFw38I6Qc03r+Lad0qmDRzohPFooUsD2GZMGOmHOipRZpZfh2OoKAxpYelXI5SZjJgrb8M7ZoxG/8PG419l5fxwaThFGC2Dzh3rpavIeZfCtSeIzhbpflVaoonndskS2AitZ5cX3hqAbAWSsknZnBJXB16F0XBw6DzWbzNRio/OFKGra/qdUnMnNF7NWi6SyYNzYQEKOD9GclaUoprTUai7qYsSSd6cSP7qZVAtsasS06DLugHdROta9wPiXOnzLtHAsLvEZLEbhUUiaalWWnpzTOFzXGtGHyuFp+HkmtBEDEwzXorQfsc0cPOh1p9385NjiZNF2OVBrHIAFyv1+7xkASD+LyCDlMRvwpE9G5JzE5CwlfXw4ytLn63+pEiGFXQYfghv2GHx1JIRhTo3gh1YcjHlDh7xMtK298UxbJ9d7ZgLc7qCdSjABa17W5rB/onfzj6VmaZ4AMRQfpnMPnZoG+p+s9TLh/8NrwuARyhUOtGZHdwWubYemQsgoJdN8tg3OsB/VVWFFDrQ2BhUFVaWZC1i8lWWHxzd5uF3Ldgna0Zsdu56z0TDiGeMxsLPh+Z5dBzB2m4PQnV60gEUninuj/sGCmOwXPPf732j5umsxkZWZBZ8q/hNsezBOkLktb21zu6PzkRH4q2Bc06Tt6e9C7/hd8JFTDkPUI4Q8vQ0HXP/P2Rrtl+E5RRm2uuF8oRYlrEuw6XuZ/yQT45IUXFaYmaMUQmOXDVR3KTdpTpodEKDpQjedNimlxho9d5dZArc1yfbKqEpzf4Uwur/vrz0l978BEw5mE/kKAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=4666e5f2c3a687908090304d050131b0"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Task Type">bffa2d7ec3a687908090304d05013120</action_type>
+        <action_type_parent display_value="Update Task Type">e35aad3ec36687908090304d0501310c</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Tax Equalization (TEQ) flow">089f5936c36687908090304d05013183</flow>
+        <generation_source/>
+        <order>10</order>
+        <parent_ui_id>30017e43-c4f1-4ddf-b6da-6de99cc59af6</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 16:40:34</sys_created_on>
+        <sys_id>6f1b21bec3a687908090304d050131f3</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="Mobility">094bebc683798310732b99c6feaad391</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 16:41:28</sys_updated_on>
+        <ui_id>763f4bfc-c336-4f8b-b8bd-28b6cfa30913</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/42STWvjMBCG/0rR2TFObDdObktLIbDdwrbbSylmLI2TAVlyZTltNuS/78g22dDuYY/z9c68j/RyFKTEWqR1DQu1RJnCdbFcJUWyStIkU0mezNP5IheRMNAgdzryDUd70H0Ij8dHdHuSeHUDHrTdlvPY4VuPnS/JY3M6cbOirtVweJ5mOCN3pJVDI9Yvr5FowbG4RyfWx08lf2ix1FCh5sGfWCNXJLLC/559nt083X9xEdRDdKFrnQp3zCOBHx6NQt5Tg+4wEg0YBd66wznjENSD0X8TOzJ+dNjAR0e/WT1dRBcL1qKTJQMa4IiLSjlBGmwO/FBdbcYmubNM+KH1ZM2o7qHSX8Wk1X1jfowWA3esodf+gnvf8SJsg69w6HR1/biz72e4d2QGBFNRWwn6HIH3jqreYxfeqqcnJvj9H8+DGhteUTbQtmS2ZevsngZZvrKJt5qDuNb2nc/paGtikMFdzIAhvuP87ZB+BkfB6j3L8HA0bfz0Zj39MsTMNuFPZHmRZLK4ntVZUswy/iCzospxVmXL+SrNsqWscnEayJdvfbA2opqglCNibuiko9Z/47v2OPk/vf4B9sX4+zEDAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=6f1b21bec3a687908090304d050131f3"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Create Catalog Task">af51fd0e73141300612c273ffff6a785</action_type>
+        <action_type_parent display_value="Create Catalog Task">f597c41073081300612c273ffff6a767</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Tax Equalization (TEQ) flow">089f5936c36687908090304d05013183</flow>
+        <generation_source/>
+        <order>2</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 15:53:18</sys_created_on>
+        <sys_id>974021b2c36687908090304d0501317d</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="Mobility">094bebc683798310732b99c6feaad391</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 16:17:42</sys_updated_on>
+        <ui_id>84899258-2880-42f2-a5e5-4c13c6caf8ea</ui_id>
+        <updation_source/>
+        <values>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</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=974021b2c36687908090304d0501317d"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Get Catalog Variables">330ba3abc31013002841b63b12d3aee8</action_type>
+        <action_type_parent display_value="Get Catalog Variables">22f0b88cc3c632002841b63b12d3aeff</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Tax Equalization (TEQ) flow">089f5936c36687908090304d05013183</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 15:51:03</sys_created_on>
+        <sys_id>9acf1576c36687908090304d05013136</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="Mobility">094bebc683798310732b99c6feaad391</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 16:17:42</sys_updated_on>
+        <ui_id>8ebadc27-8ad3-4782-9a95-407fbb9e700d</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Y227bOBD9FUPPXkMUdfXb3grsQ7eLpuhLUQi8DGNiZUkVKSfZIP++Q1ly3FBKgqIFFlg/huLhOXNmhozn032gZbANuAo5o4wLSkJCwzDKY8JTykkkKQNgwTqo2R5wZwdfejAWZKkt7HH9wKrefbi/v4LuoAWsfmWWVc11STbj5mHrwwNultq0Fbv7OGJwRex0JTuog+2nz+ugZR3SWOiC7f2TT/auhbJiHCoEvgcF+EUAnvDaACbsVc/32mIEq/dHec8E50iH9Ue6ppNOXrgO4NZCLQHpFasMrIM9qyWzTXcXbG3X40IHTL6rq7vTjp2u7THuPbs1+h88nEbrs/O3gRElypgEnL6Uo3VD8KPK1R/HTWLXoO/vWqub+ni6ZbyaDG6qfl//eQzQpQAU6yt7loLe4OnQuliculGquto1Nyef3+h6CHv8WDWCVae/mLWd5r0F49IGFezxoHLP2lbX12XbNQc9gFHLfnNd4R8bVTU3SGr0db1hwgnfoHVs8wbXfxuWP7JOuyje4jEIRuPRyFJ2TduOwTmPg4fBo/JL7/Qc4xsjKY9m4AYjOt3an5HmAKPoh/VU+fy5wlHksTjQa0yAhVKM9f2kASBMFAlTKShLBU/CPCxCGsYyTPBgoqRf/m8britt71Y/rT6w29XvLghtmHNj9VfXCDDmO3bIy4FO2A9jpFMnD3VmVljdqykrqyuw5mVvlvuH/LD+saW5M18JMSUeXB5G6aU5Sp9rrZcD/n/0mjZ4Ce0bTOgQXXlu8NB22FQoGa1kndg9Lu6Qr+z62uo9lENjlLoum9YcNNx8r5bNnq/k7LEspyKYUm/O2lWmEvAgImgEsXrarpJsXeWgdOdXWcPNWtCYxIlK5gExeABJaCQkLeYBhfAALAu5zLN0AGTFEwBJfEmpivNCMUHTKPcAYegBCiGTWPIFgPIlhWGSxgmHBYbIAySQpXGxBIAZQBhnIskWAMKPIU1kFsoswnt2BiBzDxBJlWEMCwDiS8qB4J4lQMQ8AFDqanABkFJfkkgRoJYY/Bg4zfM8WQIQ7mda8lwUSwDhMxRM5jlZsjXy+yHJFEqi6QKDb2uW5sUyA439oBUrcpktMfiADFKXOGzRdK5FfQBkOc0UgHuz/Y6byUOeAhNkiSHzGVJMTihVMQ+g0mcoEo49vQAQfh54jqlelKT8W4NTKvIiI/OAyJdEkyTnKsVbA+Zc8iVBnDLFna1zgGLGVpZyyiMsjYj5AO7XEhNcUs7SeYBQPgORsMyQ+ddMTHPFcfMCg++SjDKSxBkC2Axg5m4tMkVI7G4NmAHADIDlmDV33c8BUv8FwgcoTxYB1Ava/xf18kpeXsnLK3l5JS+v5OWVvLySp1fy22YyV1VvdqtfevE32Gks84ofsxN8Gk58PPs1+8wP3XH2YhwpnzjH6Uv0/PRlXHnN+IVEYRh+PYFZmK3854Yn2pSqwiWoH33D/MJgSjBAkPRHjVheNSrBIqlF1ePOPVqhO2Q5SXXzqNM2Z82ZCOjKm+7IdNrSdojpDm7+VYGwQ5DTLKfpOzHOenD1ab1/68Dm878Wgvs8XxgAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=9acf1576c36687908090304d05013136"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Create Catalog Task">af51fd0e73141300612c273ffff6a785</action_type>
+        <action_type_parent display_value="Create Catalog Task">f597c41073081300612c273ffff6a767</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Tax Equalization (TEQ) flow">089f5936c36687908090304d05013183</flow>
+        <generation_source/>
+        <order>11</order>
+        <parent_ui_id>30017e43-c4f1-4ddf-b6da-6de99cc59af6</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 16:29:57</sys_created_on>
+        <sys_id>9cb8e93ac3a687908090304d050131d5</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="Mobility">094bebc683798310732b99c6feaad391</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 16:41:28</sys_updated_on>
+        <ui_id>890f5518-2d8b-4155-866e-c6a40e3699e3</ui_id>
+        <updation_source/>
+        <values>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</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=9cb8e93ac3a687908090304d050131d5"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Tax Equalization (TEQ) flow">089f5936c36687908090304d05013183</flow>
+        <generation_source/>
+        <order>13</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 16:35:56</sys_created_on>
+        <sys_id>b30aa9fac3a687908090304d05013175</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="Mobility">094bebc683798310732b99c6feaad391</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 16:41:28</sys_updated_on>
+        <ui_id>40ed2b30-a7a1-481f-a7f4-40ef016e00de</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1U32vbMBD+V4KejbHjNLR5GwuBPqyFdPSl64QsXRKBLLmSnDYL+d93suU0bbculMAYzG931n0/Th+62xIpyISMQGT5RT7mRV4Uwywbno/yclyU+VAUDCAnCdGsAjxpgRsrsF4z1YTGdnsDdi05DD4zz5RZ0jy18NCA81R6qHY7PCykqxXb3MYZ7PCVVMKCJpO7+4TUzCK8B0sm21e//KYGqlgJCgenhjcVaD+4nCLGsdL76Xmv/bWXwIG1iOhUhib+CnryLCHw5EELQLoFUw4SUjEtmDd2QybeNtiwwMS1Vpv9iZXUvnNasScnfyD+KAvnFoDWeNzCvqRxQ/1yDC70uvbS6K7jWan6zRnVVPqqsxB2CwvWKH+w28YhHtRBchDRKVzcrMzjvOebSd26i2qV4UztK+a9lWXjwYXrAAXtUipW11IvaW3NWrbDKKVKlwqLdKHMI3I6udQp40F3igti6Qz707Z9y6wMJr4gDA7vWvP0oQm8nY0omLaeW8O0vSg86riVtf+EwGuIMndJzG559l4A+MXzfR9gPufXcYpxbaP6NqjzLsggBpfd/4/F9msgHlx1xMeKfjH8GxMxuC96MbdnJ8vt+V/KbVT0jwX3T3HNhu++Vwc33SbUHUbVMw/fmiwrRPEdi2Us0E2tMIZv83vExAcTDQiA2IOOKTnaWw8wk6CE+4XZPtKRgK4jwf45Plmu83HWfv9f5RO+yvc/AbNr/TZTCAAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=b30aa9fac3a687908090304d05013175"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Tax Equalization (TEQ) flow">089f5936c36687908090304d05013183</flow>
+        <generation_source/>
+        <order>8</order>
+        <parent_ui_id>7b9624ce-58b3-46e0-8b91-133862ed28d2</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 16:23:43</sys_created_on>
+        <sys_id>b4472576c3a687908090304d050131e4</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="Mobility">094bebc683798310732b99c6feaad391</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 16:34:53</sys_updated_on>
+        <ui_id>007243d3-acef-473b-ab5d-bc4c7664797b</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1UUWvbMBD+K8HPxthxGtq8jYZAH9ZCOvrSFSFb50RMllxZdpqZ/PedZDlNu67LSmAM5rc73933faePu+8CzoJZMAEWJxfJNE+TNB3H8fh8kmTTNEvGLKUASRAGkpaAlRpypRnGLRWNTXTdLeiW5zC6pIYKtSJJpOGxgdoQbqDc7bCY8boSdHvnezCTr7lgGmQwu38Ig4pqHG9AB7Pu1S+zrYAImoHAxrnKmxKkGV3Nccax1Ifu5cD9tRaLgTHz0wm3Sfxl+SRxGMCTAckA4QoqagiDkkpGjdLbYGZ0gwkNlN1Isd1XrLk0vdKSPtX8O86fxLauAJSW+y3sQ+I3NCxH4UJvKsOV7DOGZmLYnBJNKa97CXa3UNBGmIPdNjXOg8pStiR6hsXtWm2WA96CS6fOsxUqp2IfUWM0zxoDtX0OEOCWUtKq4nJFKq1a7pqRShmtBAZRIdQGMWu+khHNLe8IF0SjBebnLn1HNbciPuMYbN458eSxsbi9DE+YOM1OMHEPhaV1rnllPuHgFjzNXei9m529Z4D84vm9D2Y++7fOCdrVWfVnoy57IwMbXfX/P2bbLxZ4dN0DH0v6RfMvRHjjvsh5356dzLfnf8m3ntE/Ztzf2TUev3uvDl7aObQ+sOpG6W9EKpT3tYnjlHWdY996gpGgxl5dV/HW2f3j/g+6HcrKjhr1uOHRuocBCw6C1W8sYrC7ByCtB9if6pN5PpnG7vt/sU94sR9+ALCfU5pvCAAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=b4472576c3a687908090304d050131e4"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=089f5936c36687908090304d05013183"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=089f5936c36687908090304d05013183^sys_idNOT IN2ef265fac36687908090304d050131b8,add66536c3a687908090304d0501318b,e4976d76c3a687908090304d0501319e"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">6af265fac36687908090304d050131b7</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Tax Equalization (TEQ) flow">089f5936c36687908090304d05013183</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Do the following until">eaeb040687210300e6c2c88fc0e3ec89</logic_definition>
+        <order>3</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 16:05:00</sys_created_on>
+        <sys_id>2ef265fac36687908090304d050131b8</sys_id>
+        <sys_mod_count>14</sys_mod_count>
+        <sys_scope display_value="Mobility">094bebc683798310732b99c6feaad391</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 16:41:27</sys_updated_on>
+        <ui_id>7b9624ce-58b3-46e0-8b91-133862ed28d2</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VTYvbMBD9K0XnxMh2/JHclpaFwLYL3WUv7WJkaZyIKpJrycm6If+9I9tJlnZDS8mxOUVPM2/ezDzhPTGtq1tnH82NtXKlyeLL84RI7TH8vyeVMrs7s5J8qa1jmsNDZ5eCLEgEVZQmFeNxmubZnOZ0TmM6EzShYRyWOZkQzTaAkdxoIZ00GqEtU63H9nugFWRJFE7LMIXpbF7RaRnzaErTOAnzTIT5vAw0gCi4Yo2sJGee43D42lIai4opC0gopK0V656uzcvXUokGxoHUrMFeHDRksf/lynU1FIqVoLD8g2ukXmG69CMSWRjnFZ1lMY3DmNI0jHiUxRX+UpblHOOOie9fzeiNsfkiCNkjvWmE1xJROiHw4kALwIK99gnZMC2YM01HFq5pEWiAiXutulPEWmqHdMTHvlj5A3oq6iMrwM44DLenYzGOeYD52kgO93UvrkccK9WYw41qN/rT0INfEFSsVe64IERai3xQe9Fexqipelib3edjwVup+w7HS2U4U6cTcziHsnVg/TpAwQaJig2ra5xOUTdmK/tk1LIJVgoPgbcxFvUWDxj3wgOcEQtuEf/Qw09oBt/FR6TBZFyhLSxvZH3sbXDGoZ9K8b31eob+xk6KYRgYMKTdYJktjKIPk+s+paIHzu/p95dwJQ+XgkW8vOThhL7l4Xd3PXJZ9QU7h3+y84j8lZ+T5L+dz3b+V9s+e4sNTHbwigAuLRZ89Njy+KHwFx1u15v7DO1M881LPWOHn5r/nGFyBgAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">9cd961fac3a687908090304d05013127</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Tax Equalization (TEQ) flow">089f5936c36687908090304d05013183</flow>
+        <flow_variables_assigned>latest_notes</flow_variables_assigned>
+        <generation_source/>
+        <logic_definition display_value="Set Flow Variables">4f787d1e0f9b0010ecf0cc52ff767ea0</logic_definition>
+        <order>7</order>
+        <outputs_assigned/>
+        <parent_ui_id>7b9624ce-58b3-46e0-8b91-133862ed28d2</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 16:21:51</sys_created_on>
+        <sys_id>add66536c3a687908090304d0501318b</sys_id>
+        <sys_mod_count>9</sys_mod_count>
+        <sys_scope display_value="Mobility">094bebc683798310732b99c6feaad391</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 16:41:28</sys_updated_on>
+        <ui_id>9838deda-b74f-4f77-8e7f-54e8b3cb36e9</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VTY/aMBD9K1XOG+SQDxJuK1UrIdFdqdC9VKtoYk/AqrGzsQNLEf+9YxJAQntpTz1wAr/5eu/ZoxwC07mmc3ZpHq2VKx1Mf749BFJ7jP4fglqZ3dysJJ9p60BzXOztTATTAITIsjTOeAxZPilYzgoWs0SwlEVxlFcBtfF5aRJRXjX+PC8SlKdhg5SpwKF1pTb0Q+gWVOfhwwFZjZN0HIVVlGGYFDULq5iPQ5bFaZRPRJQX1ciXHY9UJ6RtFOxf/7Gcr6USLQ5ONNASOYdtMD3chNy+wVJBhYqmLFwr9eovNJ8L5yfRX54H0Z9b4UcRas9DTCs8o+ghwA+HWiANrUFZfAg2oAU40+4vSIsgXrS6AmupHXULfPKHlb+pdc4Y85k1kjyOffRyLAdLe5ivjeT40jhpdI84qNRQw43qNvq5V+EvA2volDtfBiGdpX7YeNaexsCpXqzN7vt54JPUJ4FDUBkO6nICRzZUnXeG7qSTyxtzemR+ezGocEMTyw00DSFl05qtPE0h0pvRStFh5F87sfObMALuFY7ITRg9Ef71BL9CK73cb9SGiv24H1q+d3haipoVGZ8UVZikRRImESQh5PTy0howrRFSlkyC48na8r3zonqTBjvK3lFKsLyVjXskClsclB/f/E700++7ed/N+27+X7spkEtLrJaewuz8BfWBPb0cv6RXaGfaX17PFTv+AXIHI3OLBwAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">1cd961fac3a687908090304d0501312c</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Tax Equalization (TEQ) flow">089f5936c36687908090304d05013183</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>9</order>
+        <outputs_assigned/>
+        <parent_ui_id>7b9624ce-58b3-46e0-8b91-133862ed28d2</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 16:25:04</sys_created_on>
+        <sys_id>e4976d76c3a687908090304d0501319e</sys_id>
+        <sys_mod_count>10</sys_mod_count>
+        <sys_scope display_value="Mobility">094bebc683798310732b99c6feaad391</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 16:41:28</sys_updated_on>
+        <ui_id>30017e43-c4f1-4ddf-b6da-6de99cc59af6</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Vy27bMBD8lUJn26AkS7Z8C1oEMJA2QBPk0gbCilzZRClSFSknruF/71IPO2gTtCh87E0ccndnxjvwITCtq1tn782VtXKjg9WXx0kgtcfo+xCUyjzdmI3ka20daI53e7sWwSrAebZIxSLlMaTLRcaWLGMxmwuWsDAOMwwmgYYK6SU3Wkgnjc47YBLsQLX+gj6FtLWC/cMZ4VupRIMDkxoaqnHYBKvDL1duX2OuoEBFhXeukXpD5dJzKxmUYcZDHkdpHDEWLedhkcZFGIkYEGJ6Nxa+H8m9u+mQt1n7eYTbcZJphKcVskmAzw61QBpdgrI4CSrQApxp9iekQRC3Wp2BrdSuV1zBs5U/qHeUJP5hiaSRD3acjvlg1eiSkRxva0+wRxwUarTQqLbSn3od3mQsoVXuhcmtpX5Ye9KexUCpvNuap8/jwGupO4HDpTIc1OkEjmwoWofW/zCosKJGeQV1TebkdWN2sismLtVso+gw85tEQ/2WzYB74jPyCGbXhH/o4AdopFfxkdpQcU+zACt53m0ktXMNSTh2tuTfW0+oFzhIyXs36IHljazdFc3Z4cD6OLnsOr/Y5MMBWYmLJAqnRZjidJ6VbFrEPJqyNE7C5UKEy6yYaUSRc0UyS8nB9zgev7aMxaLT9VscLtX2EpnKICmTkCWvZ2qevpap1017I0jRH4Lktfxljhhj/4P0MkjS5n0gBm3d8H/O0aNf/H6C7fdGIJeWiNx7bD3+e/iLPS2AT9sZejLNNy/hjB1/AuZSwG6HBgAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=089f5936c36687908090304d05013183"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=089f5936c36687908090304d05013183^sys_idNOT IN541665b2c3a687908090304d0501311d"/>
+    <sys_hub_flow_variable action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=f096c79b-4594-41a4-a821-5fae5fea5047</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>latest_notes</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Latest Notes</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Tax Equalization (TEQ) flow">089f5936c36687908090304d05013183</model>
+        <model_id>089f5936c36687908090304d05013183</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_variable_089f5936c36687908090304d05013183</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_variable</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 16:18:29</sys_created_on>
+        <sys_id>541665b2c3a687908090304d0501311d</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Mobility">094bebc683798310732b99c6feaad391</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 16:19:23</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_variable>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>request_item</element>
+        <help/>
+        <hint/>
+        <label>Request Item</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_089f5936c36687908090304d05013183</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 15:50:24</sys_created_on>
+        <sys_id>70af9d36c36687908090304d050131f7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Mobility" source="x_1040531_mobility">094bebc683798310732b99c6feaad391</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Mobility">094bebc683798310732b99c6feaad391</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 15:50:24</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_089f5936c36687908090304d05013183</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 15:50:24</sys_created_on>
+        <sys_id>bcafdd36c36687908090304d05013116</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Mobility" source="x_1040531_mobility">094bebc683798310732b99c6feaad391</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Mobility">094bebc683798310732b99c6feaad391</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 15:50:24</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_089f5936c36687908090304d05013183"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_089f5936c36687908090304d05013183"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <flow_priority>MEDIUM</flow_priority>
+        <internal_name>tax_equalization_teq_flow</internal_name>
+        <label_cache>[{"name":"e0fe7521-b16e-49f0-b3c2-0635187d189b.need_clarification","label":"6 - Get Catalog Variables➛need_clarification","reference":"fx_currency","reference_display":"Currency","type":"boolean","base_type":"boolean","usedInstances":{"30017e43-c4f1-4ddf-b6da-6de99cc59af6":["condition"],"7b9624ce-58b3-46e0-8b91-133862ed28d2":["condition"]},"attributes":{"catalogType":"7","catalogTypeLabel":"CheckBox"}},{"name":"e0fe7521-b16e-49f0-b3c2-0635187d189b.note","label":"6 - Get Catalog Variables➛note","reference":"fx_currency","reference_display":"Currency","type":"multi_small","base_type":"multi_small","usedInstances":{"9838deda-b74f-4f77-8e7f-54e8b3cb36e9":["latest_notes-0"]},"attributes":{"catalogType":"2","catalogTypeLabel":"Multi Line Text"}},{"name":"Service Catalog_1.request_item","label":"Trigger - Service Catalog➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","usedInstances":{"8ebadc27-8ad3-4782-9a95-407fbb9e700d":["requested_item"],"84899258-2880-42f2-a5e5-4c13c6caf8ea":["ah_requested_item"],"009916ff-8d00-44e0-8d72-72f0ae5b5482":["ah_requested_item"],"e0fe7521-b16e-49f0-b3c2-0635187d189b":["requested_item"],"007243d3-acef-473b-ab5d-bc4c7664797b":["record"],"5b7d146b-8a97-4a71-b297-34b3a7f32cfa":["ritm"],"890f5518-2d8b-4155-866e-c6a40e3699e3":["ah_requested_item"],"40ed2b30-a7a1-481f-a7f4-40ef016e00de":["record"],"763f4bfc-c336-4f8b-b8bd-28b6cfa30913":["ritm"]},"attributes":{"default_search_field":"number"}},{"name":"flow_variable.latest_notes","label":"Flow Variables➛Latest Notes","type":"string","base_type":"string","usedInstances":{"009916ff-8d00-44e0-8d72-72f0ae5b5482":["work_notes"],"007243d3-acef-473b-ab5d-bc4c7664797b":["work_notes"]},"attributes":{"sourceUiUniqueId":"","sourceType":"","sourceId":"","uiUniqueId":"f096c79b-4594-41a4-a821-5fae5fea5047"}}]</label_cache>
+        <master>true</master>
+        <name>Tax Equalization (TEQ) flow</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="Tax Equalization (TEQ) flow">089f5936c36687908090304d05013183</parent_flow>
+        <remote_trigger_id/>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 16:41:31</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>295b69bec3a687908090304d0501319d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Mobility">094bebc683798310732b99c6feaad391</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 16:41:31</sys_updated_on>
+        <type>flow</type>
+        <version>2</version>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=295b69bec3a687908090304d0501319d"/>
+    <sys_variable_value action="delete_multiple" query="document_key=295b69bec3a687908090304d0501319d"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=295b69bec3a687908090304d0501319d"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=295b69bec3a687908090304d0501319d^sys_idNOT IN615b69bec3a687908090304d0501319f"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>295b69bec3a687908090304d0501319d</id>
+        <name>Tax Equalization (TEQ) flow</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 16:41:31</sys_created_on>
+        <sys_id>615b69bec3a687908090304d0501319f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 16:41:31</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=615b69bec3a687908090304d0501319f"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=295b69bec3a687908090304d0501319d^sys_idNOT IN6d5b69bec3a687908090304d050131a0,a15b69bec3a687908090304d050131d7"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value>sc_req_item</default_value>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="Tax Equalization (TEQ) flow">295b69bec3a687908090304d0501319d</model>
+        <model_id>295b69bec3a687908090304d0501319d</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_295b69bec3a687908090304d0501319d</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 16:41:31</sys_created_on>
+        <sys_id>6d5b69bec3a687908090304d050131a0</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Mobility">094bebc683798310732b99c6feaad391</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 16:41:31</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=6d5b69bec3a687908090304d050131a0"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>default_search_field=number,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=reference,uiTypeLabel=Reference</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>request_item</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Reference">reference</internal_type>
+        <label>Request Item</label>
+        <mandatory>true</mandatory>
+        <max_length>32</max_length>
+        <model display_value="Tax Equalization (TEQ) flow">295b69bec3a687908090304d0501319d</model>
+        <model_id>295b69bec3a687908090304d0501319d</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_295b69bec3a687908090304d0501319d</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference display_value="" name="sc_req_item">sc_req_item</reference>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 16:41:31</sys_created_on>
+        <sys_id>a15b69bec3a687908090304d050131d7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Mobility">094bebc683798310732b99c6feaad391</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 16:41:31</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=a15b69bec3a687908090304d050131d7"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=295b69bec3a687908090304d0501319d"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=295b69bec3a687908090304d0501319d"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=295b69bec3a687908090304d0501319d^sys_idNOT IN8e5ba9bec3a687908090304d05013131"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Tax Equalization (TEQ) flow">295b69bec3a687908090304d0501319d</flow>
+        <generation_source/>
+        <name>Service Catalog</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 16:41:33</sys_created_on>
+        <sys_id>8e5ba9bec3a687908090304d05013131</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 16:41:33</sys_updated_on>
+        <trigger_definition display_value="Service Catalog">c43a1011c36813002841b63b12d3ae15</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/61T32vbMBD+V4KeNvDATtZm8dsYFALdCk3Xl1KMIp0SMVlyJdmtF/q/7y62k7TzxqB70/38vrv7dLdjhq/BsJxd13ZyYdzjZGlZwrSN4C03N20FGBRbpwWgv3tc6hBZfrdjagUPNVgM5R+yhKlbbmrKX3PxY+NdbSXWqMsTCEUQ2k6OGZN3EhSvTXxPucuSb6gDvVdgQESQLFfcBEDP93BqfdUhaLvpHc/Jn/ko5+HvfF5mvIHFfcJKbiWPzrfHJO/KGygrwyMcnM5L8CzP0jRhDRFdtWEpO1TLS8L3tS2IYaHpKE0/DT6lDtisvT16xFYb6cHiXZBCxT12iNR/9yqkCeI8XaRiPl3M59N0NktTdbZWQgkx/5Sl59nZAhuOC2OUWHylktPJ4CmClScL+307Hri8subo2KL8uqlK/hT0T2z+MaU8Bb67LsUOZtFvY1gEsQh7fZp/V14zJt1+kJS0NdbrhWqaMbENqyBd9Ghf/j/B7M0Ep0SwW91VFbVDsbAZnZavDdWENnQH9yCwpIhebzZYiEXO1KX9NqaLnv2JSuuA14KKFEEnHr7Hauser4dzXmi7p9QHjRPcHCweEXldR9rfjnHZcKwgRUePGM97VRQPNVXs/8mAVewnooQgvK7iZxF1A4dP+wt8tA/9CQUAAA==</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>service_catalog</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=295b69bec3a687908090304d0501319d^sys_idNOT IN315ba9bec3a687908090304d05013128,355ba9bec3a687908090304d0501312d,395ba9bec3a687908090304d05013129,395ba9bec3a687908090304d05013130,3d5ba9bec3a687908090304d0501312e,b95ba9bec3a687908090304d0501312a,bd5ba9bec3a687908090304d0501312b,bd5ba9bec3a687908090304d0501312f,fd5ba9bec3a687908090304d05013125"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Create Catalog Task">af51fd0e73141300612c273ffff6a785</action_type>
+        <action_type_parent display_value="Create Catalog Task">f597c41073081300612c273ffff6a767</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>af51fd0e73141300612c273ffff6a785</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Tax Equalization (TEQ) flow">295b69bec3a687908090304d0501319d</flow>
+        <generation_source/>
+        <order>2</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 16:41:32</sys_created_on>
+        <sys_id>315ba9bec3a687908090304d05013128</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Mobility">094bebc683798310732b99c6feaad391</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 16:41:32</sys_updated_on>
+        <ui_id>84899258-2880-42f2-a5e5-4c13c6caf8ea</ui_id>
+        <updation_source/>
+        <values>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</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=315ba9bec3a687908090304d05013128"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Tax Equalization (TEQ) flow">295b69bec3a687908090304d0501319d</flow>
+        <generation_source/>
+        <order>8</order>
+        <parent_ui_id>7b9624ce-58b3-46e0-8b91-133862ed28d2</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 16:41:32</sys_created_on>
+        <sys_id>355ba9bec3a687908090304d0501312d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Mobility">094bebc683798310732b99c6feaad391</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 16:41:32</sys_updated_on>
+        <ui_id>007243d3-acef-473b-ab5d-bc4c7664797b</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVXWsiMRT9K5JnGWbUSuvbogiFbgu6+NItQ5xcNWwmmSYZrTv43/cmk1Gx0lboi6xv9ys558y55rkinJEB6QGLk7ukn3WTbrcTx53bXjLvd+dJh3UpQELaRNIcsFNDpjTDeE1F6RJVNQW95hm0htRSoZZpEml4LcHYlFvIdztsZtwUgm5nYQYz2YoLpkGSwfNLmxRU4/EWNBlUJ6Wv4hN0DgJbJw3AU8B2W7iYqazMQSK4JvkQJkeh0rofYQWHHJwkbhN4syAZIJAFFQbaJKeSUav0lgysLjGhgbInKbb7jhWXtiaa0zfD/+LNvdj1LQCZZUGEfZgGger0YoRKTvHkzJZ6r5dCjU2tCYMFLYUdHufqhqfCciXrEUvnoplWoszlY60I2R9w9D1KgyCgcDwd8prWYrpSm0kDcsyllyRQFCqjYh9RazWfl9bBqQgI8BrntCi4XKaFVmvuhxFKHi0FBtFCqA3eafhSRjRzuCNUlUZjzI98ekY1dyR+4jE4vGsTszVDQY05UEEN09fSIamJBQqpV8FLkHonuOFM88L+wKvWEIDv2mED5jcfOSy7Oxjq6MzDFpgsRdN7w7+3+6ReB2Ct+7p+mfm/AK0x/y//yc9DDf5/l3s4nm091oXg/ptvc//tNbk/0Lh6+39m+rjz4d/qkZO8z82R4TdK/0mlQsK/yzjusqryfNYBciSodS+A7zj3BFw8f9nOfIFZszNjDoKZM1SbhYG8cGjSmvrJ0oRiaxaK+2fj2zYn6cf+d0X789+8Hi//AFKN27RBCQAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=355ba9bec3a687908090304d0501312d"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Reset variable - Need Clarification">af54adbec36687908090304d0501314f</action_type>
+        <action_type_parent display_value="Reset variable - Need Clarification">d3632d3ec36687908090304d05013165</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>af54adbec36687908090304d0501314f</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Tax Equalization (TEQ) flow">295b69bec3a687908090304d0501319d</flow>
+        <generation_source/>
+        <order>4</order>
+        <parent_ui_id>7b9624ce-58b3-46e0-8b91-133862ed28d2</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 16:41:32</sys_created_on>
+        <sys_id>395ba9bec3a687908090304d05013129</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Mobility">094bebc683798310732b99c6feaad391</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 16:41:32</sys_updated_on>
+        <ui_id>5b7d146b-8a97-4a71-b297-34b3a7f32cfa</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/42Sy27bMBBFfyXgWhbkh5zYu8KBAQNNA9RpNkEgDMmRTYCiFD6cuIb/vUNJcYS6iy7nzoN3zvDlxJRkS4a3+QwkRzGdz+9uF9ldtsim2UxmeTaejvOcJcxAhVRpla8oOoAOMTydtmgPSuDNCjzoeleMU4tvAZ0vlMfqfKZiqVyj4fjc95Ai9kpLi4YtX14T1oCl4R4tW57+Sv2vOw0cNZX+3Dw9XJn1x6aNsEQaLLCXvn/2DPTaymhjnDD88Ggk0vslaIcJq8BI8LU9XhSLIB+N/hL2yvhuwQo+nPpNr04nyeDhJXOiID4tGzbIFD2j1k6LD+XNpisq7wnt1tsgfLAXgDVBdx0kiSUE7VdDrSt4bLyqTdfigetrB6LWoTI/Ol7sMmtwq+DIHTYRRtyuX7Xc7uv3C7m1Mi23PqlrAXpQimDFfq1Qx2uaUHGqTRh4bxUPPlo+saCers/Uif86FGqsyE9RQdMosysaWx9U64FWqtKdpiAtdf1O3p3amRRERJHSCSFdk37fys9gVeTyQGNaU0H9MooOsIlW+WKa5/TlRnd8IUczzsWI89liJIGLyWTCxzgv2Tlh7uhWGpz7wkhLFG8hQuig9viK7hixRVjV+G9k6oA9qfPrHyxQG+CPAwAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=395ba9bec3a687908090304d05013129"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Tax Equalization (TEQ) flow">295b69bec3a687908090304d0501319d</flow>
+        <generation_source/>
+        <order>13</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 16:41:32</sys_created_on>
+        <sys_id>395ba9bec3a687908090304d05013130</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Mobility">094bebc683798310732b99c6feaad391</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 16:41:32</sys_updated_on>
+        <ui_id>40ed2b30-a7a1-481f-a7f4-40ef016e00de</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVTW+jMBT8K5HPCEFIoza3VaJIlbqtlKxy6XaRsR+JJWOobdJmo/z3fYAhKKnaVOqlWm7vy54Z5sHjnghOJmQEPAhvwjGLwigaBsHwehQm4ygJhzyiACHxiKIZYKcGlmuO8ZbKskrs90vQW8FgMKWWynwdh76G5xKMjYWF7HDAZi5MIelu5WYwwzZCcg2KTB6fPFJQjcdb0GSyPyldik/SBCS2LlqAp4DtrqhinrMyA4Xg2uSdm5y5yuB2hhUcquCEgUfg1YLigEBSKg14JKOKU5vrHZlYXWJCA+UPSu66jo1QtiGa0Vcj/uLNo6DqSwGZMSdCF8ZOoCadzlDJJZ7MbKk7vXLU2DSacEhpKe20n2saHgorctWMWJrIdjqXZabuG0VId0DvfZQGQUBR8ayQN7TS5SZ/WbQg50LVkjiKMmdUdhG1VouktBWcPQEJtcYZLQqh1nGh862ohxFK5q8lBn4q8xe804i18imrcPuoKvXnmJ/V6RXVoiLxE4/B4YNHzM5MJTXmSAU1jJ/LCklDzFGIaxVqCeLaCdUw06KwP/CqLTjgB89tQHL1nsPYzdFQvTOPW2BYjKavDX9u90WzDsAHt039c+a/AFpr/l/1K38bqvP/We6uPzu4bwrO/Vdf5v7r7+R+R+Pb2/8j0wfDdz+rPSfVPjd9w1tq4XcZBBGP/mCwdgHyKySa+XwLLpj43F5cgL7di7kAyc0bdNqlAMSA8OKG3sliuOJg5Yrdr+HLtiMcB/XzjXbkv/lDPP0DsACMMiUJAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=395ba9bec3a687908090304d05013130"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Task Type">bffa2d7ec3a687908090304d05013120</action_type>
+        <action_type_parent display_value="Update Task Type">e35aad3ec36687908090304d0501310c</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>bffa2d7ec3a687908090304d05013120</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Tax Equalization (TEQ) flow">295b69bec3a687908090304d0501319d</flow>
+        <generation_source/>
+        <order>10</order>
+        <parent_ui_id>30017e43-c4f1-4ddf-b6da-6de99cc59af6</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 16:41:32</sys_created_on>
+        <sys_id>3d5ba9bec3a687908090304d0501312e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Mobility">094bebc683798310732b99c6feaad391</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 16:41:32</sys_updated_on>
+        <ui_id>763f4bfc-c336-4f8b-b8bd-28b6cfa30913</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/42STW/aQBCG/0q0Z2MZbILDrSJCQmoaqaS5RJE13h3DSuu1sx8kFPHfO2s7xCo99DjvfOw7z+zLiUnBliytKpiJBfIUbvPFXZInd0maZCKZJ9N0OpuziGmokSqNdDVFB1A+hKfTFs1BcrxZgQPV7IppbPDNo3WFdFifz1QspG0VHJ+HHlL4XiphULPly2vEWjA03KFhy9Nfqf91p6BERaU/N08PV2bdse0irJAGcxyk7589I70xItiYRgw/HGqB9H4FymLEatACXGOOF8UgiEetvoS91K5fsIYPK3/Tq+ksGj28ZJYXxKdjw0aZYmDU2enwobjZ9EXVPaHdOuO58+YCsCHotocksAKv3Gqs9QWPrZON7lsclOraAW+Ur/WPnhe7zBrdyltyh22AEbYbVq22++b9Qm4tdcdtSKqGgxqVIhi+X0tU4Zra1yXVRgycM7L0Llg+MS+frs/Ui/86FCqsyU9RQ9tKvSta0xxk54FWquOdoiCuVPNO3q3c6Rh4QBHTCSFek37fyc9gZODyQGM6U17+0pIOsAlWs3meZDy/nVRZkk8y+oWTvJzjpMwW07s0yxa8nLNzxOzRrhRY+4WRlijefIDQQx3wFf0xQgs3snXfyNQBB1Ln1z87vapxjwMAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=3d5ba9bec3a687908090304d0501312e"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Create Catalog Task">af51fd0e73141300612c273ffff6a785</action_type>
+        <action_type_parent display_value="Create Catalog Task">f597c41073081300612c273ffff6a767</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>af51fd0e73141300612c273ffff6a785</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Tax Equalization (TEQ) flow">295b69bec3a687908090304d0501319d</flow>
+        <generation_source/>
+        <order>5</order>
+        <parent_ui_id>7b9624ce-58b3-46e0-8b91-133862ed28d2</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 16:41:32</sys_created_on>
+        <sys_id>b95ba9bec3a687908090304d0501312a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Mobility">094bebc683798310732b99c6feaad391</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 16:41:32</sys_updated_on>
+        <ui_id>009916ff-8d00-44e0-8d72-72f0ae5b5482</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Y227jNhD9FUJPLeB1JSu+JG9t0gAFurtFvEgfNluBlkYxEUrUkpQd18i/dyhStmw5Ttw6QRZbvWk4JM9czpDDz0uPJd6ZR9N+kCY+DMPgJAh9fxD04t4wTPEb0OFo5HW8nGZgNKeRphMOUfXf8WaUl0auYpSrO5QkTBWcLq5bA/GU8URC7p19/tLxCipxBQ3SO1tuDT0XEqcT4Kj6yQAiHyygR3DqRWHELdnvu9YQMjG4/I4H9xryBBBQSrmCjpfRPKFayMVKIoEmH3OOAi1L/J+yXOOCntG9V+xv3HbkG7UU0MIY7NjqN3L+suL0gmo6xoViXUqnGk8Fi0FZ3ySQ0pLr86bMKnwsNBO5nVKZ6WYLXmb5B+sVb7VAOzxu4OKx8JUKsUJh3GEMdNan46mYX9XGXLK88pwb5CKmfPVHtZZsUmoDe+kBhwwXijJaFCy/jQopZqyajJCz7i3Hn27KxRw3Vew279LY2NdF79PuJcovKvE1lcwY+x6Xwcm4CzdzKtgoVibmGBYcYAqlkhW1bypU3kPHUwt1zqlSax9hcKKvpYFuPeaMjqx7zZRqoZ8R0QycfQ8dx6VhuC9xqb+RoxK+lqA0JBHTkDX4tFyOQc4wrOQcDebiNgq6TrlSfXhoU+1gjj0Das2xqxoo+c0C3WOD49o64zepdtWQO6YF+5lmibUmmtPYwbSwt8k0zAOEVwPbRbqWYa9OwWNwKx0DlfH0kgE3gc3LbGLZ8CqcExiVKJGiKJzRFeWOT61wuDdfBxtpqaZCamNItaCJy5pdVzBjMCeYYQRFDO0D4tK4Tav9yocx7hkW1IwbG/zkYgP/fusc7xSGPL/dIt24FjrG9Q482x6nXNDz/bd7vn0rB9cLnEP7Uy3eSKfUFA7VYEgjs25K3w+Tc5EVHDObYD4JZIPZE8uqOruRN/k74kiSgKaMq4osqZAZqdZTRJWTjGlTZakiSBJNREr0dEWkrl3lnAsFKKeamFuHUb7xKmFCagDJjUcEhqyayiSsWIlQq33LwlAUMUggGcVg/DUX8i7KBQqtLctlFZ+ZC0GXG31tNXYdrN+3Mw68UzyddnWFu6yTbkce1vd1QDsRUGTzcuvO7gbJtRt0tS08Wm0b9Fu1bX0h3lXi3GWNfLIqb6Dc2bvTN1/tWF6UWnU327onKmC6NxUnvY3Mm1OmG/UvaFcB10ccRodnYKjp8KdF0ILkqDARggPNtzmAoH66rFqZVf6fHC3/T97uwe6isbtrdYPf6cn/RM41XnNW5TV2TeZWFwp+Pw38QRKHdBBP+v7IP/VD/yTx+34Q4h5tkrwXE8aZXpB3WAPvya/GCKbsefSHFBh6dWwObTwF1UdCXYg3u9XH7D28Y+0fjWM7WlZEt69l3bLtDRwy/71htQ9vr9OuYu80j1S1/8v1qsPJ3qRtPFXWuVjfwJrX8CDsjfpxSuMQ6MnwdIuAoX9m0iQSVRijHOadUzoaBo9OGMD2hDaDX2PLA6+UT7uy5n9NjeuGL/e4ue6YeammkzK+A73F/LEZIb/UQ478g/+b5395hDIVpViA0XfrOGBOQOVJ9yTbeTnii1KiU2sHtPPSEhqH5uka3w8/mtfjPOZlAlGG7mGy0S8p0I1HZuOuBjCQ0Vza3Y9eaL78A1e1Z/i9GQAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=b95ba9bec3a687908090304d0501312a"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Get Catalog Variables">330ba3abc31013002841b63b12d3aee8</action_type>
+        <action_type_parent display_value="Get Catalog Variables">22f0b88cc3c632002841b63b12d3aeff</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>330ba3abc31013002841b63b12d3aee8</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Tax Equalization (TEQ) flow">295b69bec3a687908090304d0501319d</flow>
+        <generation_source/>
+        <order>6</order>
+        <parent_ui_id>7b9624ce-58b3-46e0-8b91-133862ed28d2</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 16:41:32</sys_created_on>
+        <sys_id>bd5ba9bec3a687908090304d0501312b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Mobility">094bebc683798310732b99c6feaad391</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 16:41:32</sys_updated_on>
+        <ui_id>e0fe7521-b16e-49f0-b3c2-0635187d189b</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/91VUU/bMBD+K5GfsyppaIG+bTCkSWNMdOIFIctxLtSaEwfbaekq/vvOidOGMkqRBtL2mPPZd9939325XhGRkQlJ8yhlCUt5EkdxEkXDo4M4HSdpPMwSBsBISEpWAGZquKvBWMiosFBgfM5k7Q5WqynoueAQnDDLpLql8cAnN6kPD5icCVNJtrzydzDCZ0JmGkoyub4JScU0lrGgyWS1dbRvn5KlIDF1WqeFsNhocNl2sQODXVZtPAesx8GHvvqnLntxpTPXXRQSuLdQZoBt5UwaCEnByoxZpZdkYnWNAQ0suyjlcp0xE6VtYRfs3ohfWDQZhr26E2I4xfa6xtYn1DPXdOO7D760SfkpEj7FktzWek2rwlGYlroMclZLe9KPtQkXlRWqbK9YlsrutpJ1UX5r2SLrB3pjqw22BJUjwEHy+PLpTC3WbJ2JsuHKH0rFmeylAtN8diZAusGWdZFibkiYtVqktXV9rghIKLAALVhVifKWVlrNRfMo9lgMbiV+DHKpFtiMEbflgHEHaIBzYIMzjJ824SumhUN3js80VRROhWZaVZUH7QZGHkJiluZEMmM22HEE9K52nbdMeMy0pc1d4VpU9iMWnoOH9xB2ukp37Wseb3YSR4nztUC5V8+WvCAa5XE0znjCxjwdRUfRcZREB1k0wofjPHsqrnOVCinsMvgQ/GD3wWcHQhjm+Am+a4WbYF6vv5fxdPr74QF1dtBsqwlQI0E3jmAK1rxMwevVGb+ZOi3FDXnUoKH4MJ17SNS0kP4k3JeJ+C+U7Gq9l46FQbcsFO5Mg5n2Z9VIGuWJQHAqrsVNcIb1qK5LKwqgjcSoKKmqzFzA4u3s4HC3fA43Wug2rNsr07OCY3Z0GPOc8QTYweHxlhWMYeLWEsE4BmkJizBOhkejZy8k0faFp17yHiVf50R7UNk5Uae7qx6XO2j2dmNkbWZpzX+C3TKcqTsJPnVH3nOGuz3HR/YxnXgYRdFj33nGUf5Vy3hsDijiHH0fudvMAXcCGiZJcwWLvpWF7GUFuHQllzVmFkiF0Fhl3aqz7nWao6bXBGi60G2ldUql8Y6eu1+FBG4bkJ1XqVpz72UY3dbI3zOkm98lU/Ti+QsAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=bd5ba9bec3a687908090304d0501312b"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Create Catalog Task">af51fd0e73141300612c273ffff6a785</action_type>
+        <action_type_parent display_value="Create Catalog Task">f597c41073081300612c273ffff6a767</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>af51fd0e73141300612c273ffff6a785</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Tax Equalization (TEQ) flow">295b69bec3a687908090304d0501319d</flow>
+        <generation_source/>
+        <order>11</order>
+        <parent_ui_id>30017e43-c4f1-4ddf-b6da-6de99cc59af6</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 16:41:32</sys_created_on>
+        <sys_id>bd5ba9bec3a687908090304d0501312f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Mobility">094bebc683798310732b99c6feaad391</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 16:41:32</sys_updated_on>
+        <ui_id>890f5518-2d8b-4155-866e-c6a40e3699e3</ui_id>
+        <updation_source/>
+        <values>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</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=bd5ba9bec3a687908090304d0501312f"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Get Catalog Variables">330ba3abc31013002841b63b12d3aee8</action_type>
+        <action_type_parent display_value="Get Catalog Variables">22f0b88cc3c632002841b63b12d3aeff</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>330ba3abc31013002841b63b12d3aee8</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Tax Equalization (TEQ) flow">295b69bec3a687908090304d0501319d</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 16:41:32</sys_created_on>
+        <sys_id>fd5ba9bec3a687908090304d05013125</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Mobility">094bebc683798310732b99c6feaad391</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 16:41:32</sys_updated_on>
+        <ui_id>8ebadc27-8ad3-4782-9a95-407fbb9e700d</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Y227jNhD9FUPPriGKuvptm22AAt1usVnkZbEQeBkmRHVbiXLiBvn3DmXZcUIpF6Ap0MKPGc3hOXMj4/l252nprT2ufM4o44ISn1DfD9KQ8JhyEkjKAJi39CpWAnq28KOHzoDMtYES7RtW9PbD3d0FtBstYHHGDCvqq5ysRufB9f4enaXumoJtL0cMWsS1LmQLlbf+9n3pNaxFGgOtt7578um1OgvGoUDXi56X2qDQxZedimdiMNtmZ1eAfAJG02/jUV+O7HUrrTp/6cGtgUoCylKs6GDplaySzNTt1lubtkdDC0x+rortweNaV2YXdsluO/0XktJgecS79jqRo7y9sMOXfMzcoGZUv/h156Q+YsIvkFKYvj2ktcZSdLvUSVCsL8zZsW3n8Lkxuq52EMN4sUfXRV9Wv++y5R0OOCpb36EkaGwCbEhjfOriur45ZOtcV0Ouxo9FLVhx5AqsFdfnGgpb2KovOfouPWZMq3lvrM47DwookSAvWdPo6ipv2nqjh0NRY7m6KvCPlSrqGxTT6atqxYQNaIV1YKtztH8czJes1Ta6T3jMwFJjVXLZ1k0zBm0L5t0vvW7bnRWs6x5ixxLkP3qrfJeJMeZ8lzYLEa1uzAck3sAY3v1yP1f8uX5V5KEnsZRYXwO5GKfnyXiBHynix1JQFgse+amf+dQPpR/hwURJd7g+1VwX2mwXPy2+stvFLzYI3TGbn8UfbY2d0L19/l6OZz9/X8eA9tfB0K3dAmdksS/H4gJM93IK3j6d5N2m0+TYIY8EdjkenG/GkPJuF9LU4L6ciP/FJFuuf2uOdYe3ZVljzwwx58e1GkYaxxMDwapYiQ/Ga+TL274yuoR8GLFcV3nddBsNN+93HSTPj0/yMAv7Dtv3VXd0FchYAh5EBA0gVE+vAknWti0xGJvBvIKbpaAhCSMVTQNCcACS0EBImk0DMuEAWOJzmSbxAEiyJwASuZJiFaaZYoLGQeoAfN8BZEJGoeQzAOVK8v0oDiMOMwyBA4ggicNsDgATAD9MRJTMAIQbQxzJxJdJgHf4BECmDiCQKsEYZgDElZQCQZ85QMAcAFBqe3AGEFNXkogRoOYY3Bg4TdM0mgMQ7lZa8lRkcwDhMmRMpimZS2vgzkOUKJRE4xkGN61JnGbzDDR0g1YsS2Uyx+ACEoht4XBE46kRdQGQpDRRAPb/AXfiJuqQxsAEmWNIXIYYi+NLlU0DqHQZsojjTM8AhFsHnmKpZyUp99bglIo0S8g0IHAl0ShKuYrx1oCpLLmSIIyZ4jatU4BsIq0s5pQH2BoBcwHc7SUmuKScxdMAoVwGImGeIXGvmZCmiqPzDIObJRkkJAoTBLAJwMTdmiWKkNDeGjABgAkAS7Fq9rqfAsTuC4QPUBrNAqgTtPvv7+mVPL2Sp1fy9EqeXsnTK3l6JQ+v5Nv2Pa/4wbrf9+y3G5dHv1if+TE7LnW6ou+ueS/+BPNkrXNhvyx+3n8aNzvB85ud0fKa1Q4JfN9/vN2Z2dv8Vxczj1cwustVgSaoHuqAPQFDJr0BgqTvtah51cIFm64SRY+eJaZCt8hykGoXZAc3m5ojEdDmN+2O6eDStIhpN3YhV4AwQ5D7jVDdt2LcGKH16Yz8c2uf738DjZgv+l8ZAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=fd5ba9bec3a687908090304d05013125"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=295b69bec3a687908090304d0501319d"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=295b69bec3a687908090304d0501319d^sys_idNOT IN315ba9bec3a687908090304d05013123,355ba9bec3a687908090304d05013121,fd5ba9bec3a687908090304d0501311e"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">1cd961fac3a687908090304d0501312c</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Tax Equalization (TEQ) flow">295b69bec3a687908090304d0501319d</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>9</order>
+        <outputs_assigned/>
+        <parent_ui_id>7b9624ce-58b3-46e0-8b91-133862ed28d2</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 16:41:32</sys_created_on>
+        <sys_id>315ba9bec3a687908090304d05013123</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 16:41:32</sys_updated_on>
+        <ui_id>30017e43-c4f1-4ddf-b6da-6de99cc59af6</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1V0U7bMBT9lcnPaeUkTdrwhkBISGxIA+1lQ9GNfVOsOXYWO0BX9d93naQt2pg2NB73Zh/73nvOiY+yZbb3be/drT11Tq0NO/l8FzFlAkbrLau1fbyyayUujfNgBN5s3KVkJwwXxTKXy1ykkK+WBV/xgqd8IXnG4zQukEXMQIN0U1gjlVfWlAMQsQfQfTigpVSu1bD5dETEvdKyw4lJCx3VeOzYyfanIxVY1BzquBCxSJM8TThPVou4ytMqTmQKCCk11FChpqtnexrvrgbk9/z8pg24850y62l/NXW52YO2k4FVzCOGTx6NROJTg3YYsQaMBG+7zQHpEOS10UfgXhk/Cm7gyanvNDDJsnCxRpIoJjcO23JyaoTrc/BAVHrh++5gnFUC3WiOxBp67c+eY+OF6zZIHUs8VHpfbXXfmA+jI+zQ4NmH6R2RwDYoDdQnHfXNvX38uGd5oczgynSorQB92IEn76reBz5bhhobalQ20LbkaNl29kENxcSlma81bebh9dHQ8DLnIALxORkL8wvCzwf4E3QqqHhPbah4pFmBU6IcXjG1I5uQ7SLmNu5Mg3NHkeRu+a0PFEfJk7hy9CeUiE61/pQmP+CkYxe9bSie5WG7RV7jMkviWRXnOFsUNZ9VqUhmPE+zeLWU8aqo5gZRlkKT8FoJCD12uy8956kclP4Sqrdq+7pkFpDVWcyzl5O5yF9K5sv2vCaOyR/iGKT8ZRo55//j+M9xVK4cQzRpG4a/YRrvQnzGmQevhXJE7TZgl/s/WTjY0OMKmT1Cj7b7GkQdsd0PEgg+qhMHAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">9cd961fac3a687908090304d05013127</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Tax Equalization (TEQ) flow">295b69bec3a687908090304d0501319d</flow>
+        <flow_variables_assigned>latest_notes</flow_variables_assigned>
+        <generation_source/>
+        <logic_definition display_value="Set Flow Variables">4f787d1e0f9b0010ecf0cc52ff767ea0</logic_definition>
+        <order>7</order>
+        <outputs_assigned/>
+        <parent_ui_id>7b9624ce-58b3-46e0-8b91-133862ed28d2</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 16:41:32</sys_created_on>
+        <sys_id>355ba9bec3a687908090304d05013121</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 16:41:32</sys_updated_on>
+        <ui_id>9838deda-b74f-4f77-8e7f-54e8b3cb36e9</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VwW7iMBD9lZXPBDklCUlvVatKSGwrLWwvqwpN7AlYa+w0dqAs4t93TAJU3R5We1z1lPj5zfi954yyZ7b1devd3N44p5aGXf94HjBlAkbve1Zpu53apRIT4zwYgbOdm0h2zUDKLEtHmRhBlo8LnvOCj3giecrjUZyXjNoEXprExCuvPubFkngG1khMDR6dXxhLD0I3oNsA7/fIKxynV3FUxhlGSVHxqByJq4hnozTOxzLOi3IYyg4HqpPK1Rp2T/9YLlZKywb7JGpoSJzHhl3v3239rTsNJWqiTo/2vjz09j427Xd1QJ1vlFn262nfYHYCbSODoHjA8NWjkUhKKtAOB2wNRoK3ze6MNAjy0egLsFLGUzcWyK9O/aLzcs55YFZI7gR2u+flok+0g6s78EBSWuHbpqeKlVUCXZeLxApa7W/fYh3hsfbKmq7EQ6lP1Va3a/PQ5cHODU4XSEjrSATWwWrQ3hupZiu7/XZSea/MMZV+U1sB+rwCT9mVbciY7rFV83cxd8gfQaPGNZ24WENdE7KoG7tRx1NI9Hq41LQYhgkhdWF6hiCCwyFdAQzvCb87wk/QqGD3K7Wh4nDcd6NeWjwOUsWLTIyLMkrSIomSGJIIcvpa0wowrRBSnozZYcDczt1qcO4SFN3Q4qUNNrvY+oAWXcahRDSq9jckaoN9FofnMFmdns8J/5zwzwn/HydcolCOdM6DqMnpbx42dvRVhlG/QFvb/AwOL9jhNyP3IwcXCAAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">6af265fac36687908090304d050131b7</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Tax Equalization (TEQ) flow">295b69bec3a687908090304d0501319d</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Do the following until">eaeb040687210300e6c2c88fc0e3ec89</logic_definition>
+        <order>3</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 16:41:32</sys_created_on>
+        <sys_id>fd5ba9bec3a687908090304d0501311e</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 16:41:32</sys_updated_on>
+        <ui_id>7b9624ce-58b3-46e0-8b91-133862ed28d2</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VXW/aMBT9K5OfATkJ+YC3iqoSUrdKa9WXrYocf4A1Y2e2A80Q/33XSYBqa7VV43F5wsf3npx7co/YI9P4uvHuwVw5J1cazb88jZDUAYPfeySU2d2alaRL7TzRlN+3bsnQHMVcxFkqCE2yrMhnuMAznOApwymOkqgq0AhpsuFQSY1m0kujAdoS1QRsv+dY8DyNo3EVZXw8nQk8rhIaj3GWpFGRs6iYVRPNOSupIlYKSUngOBy+NhgnTBDlOBAy6WpF2sdL89K1VMzywZCaWJjFc4vm+1+uZDCD5VFSCDzNE5xECcZZFNM4TwQ8GckLCoSKVFxB6eKFG68Y5Ns6QM5bqVfD+XZovT+CxrIgJcZ4hPiz55pxUNFJH6EN0Yx4Y1s097YBwHLC7rRqTxVrqT3QoVD77OQP3lHhUCk4DEZ5f3s6loPLPSyuiSegpaG+sUMpXRtJuestYVyQRvnFS6wvuKu7MbsWTyp17Daq2ehPvRvoRHD8qIA0DkTwOkwatA+DiPu12X0+qryRurNluFSGEnU6EQ/mVY0PevaIK74BonJD6hosLWtrtrJrBi2byUrBYRJWH14aYjEhNAifgLFkcgP4dQc/wgKFKT4CDTTDMrjSUSvr42z9Nh1GyLVuoYhz5xnB3PJ7ExT2Ew+zlb09oaUjuoIXb/kwxmF02UCWHXBO5e95encSKkZiWr2VhBS/loQP/YK/re89oYj+FIoB+atUpOn/UPxjKC63/E9hUXvuk6dUOpDwELDl8U8rXLSwOSEiZ2hn7Lcg/owdfgLx3mHP/gYAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=295b69bec3a687908090304d0501319d"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=295b69bec3a687908090304d0501319d^sys_idNOT IN715ba9bec3a687908090304d05013108"/>
+    <sys_hub_flow_variable action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=f096c79b-4594-41a4-a821-5fae5fea5047</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>latest_notes</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Latest Notes</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Tax Equalization (TEQ) flow">295b69bec3a687908090304d0501319d</model>
+        <model_id>295b69bec3a687908090304d0501319d</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_variable_295b69bec3a687908090304d0501319d</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_variable</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 16:41:32</sys_created_on>
+        <sys_id>715ba9bec3a687908090304d05013108</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Mobility">094bebc683798310732b99c6feaad391</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 16:41:32</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_variable>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_295b69bec3a687908090304d0501319d</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 16:41:31</sys_created_on>
+        <sys_id>a95b69bec3a687908090304d050131d2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Mobility" source="x_1040531_mobility">094bebc683798310732b99c6feaad391</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Mobility">094bebc683798310732b99c6feaad391</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 16:41:31</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>request_item</element>
+        <help/>
+        <hint/>
+        <label>Request Item</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_295b69bec3a687908090304d0501319d</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 16:41:31</sys_created_on>
+        <sys_id>b15b69bec3a687908090304d050131f7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Mobility" source="x_1040531_mobility">094bebc683798310732b99c6feaad391</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Mobility">094bebc683798310732b99c6feaad391</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 16:41:31</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_295b69bec3a687908090304d0501319d"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_295b69bec3a687908090304d0501319d"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>089f5936c36687908090304d05013183</sys_id>
+        <latest_snapshot>295b69bec3a687908090304d0501319d</latest_snapshot>
+        <compiler_build/>
+        <version_record/>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=089f5936c36687908090304d05013183^sys_idNOT INe25ba9bec3a687908090304d050131ce"/>
+    <sys_flow_trigger_plan action="INSERT_OR_UPDATE">
+        <binding_strategy>com.snc.process_flow.engine.binding.RunAlways</binding_strategy>
+        <plan/>
+        <plan_id>089f5936c36687908090304d05013183</plan_id>
+        <snapshot>295b69bec3a687908090304d0501319d</snapshot>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 16:41:35</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>e25ba9bec3a687908090304d050131ce</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 16:41:35</sys_updated_on>
+        <trigger display_value="">e25ba9bec3a687908090304d050131cd</trigger>
+    </sys_flow_trigger_plan>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=089f5936c36687908090304d05013183"/>
+</record_update>

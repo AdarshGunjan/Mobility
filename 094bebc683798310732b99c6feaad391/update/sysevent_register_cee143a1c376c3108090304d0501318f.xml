@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sysevent_register">
+    <sysevent_register action="INSERT_OR_UPDATE">
+        <caller_access/>
+        <derived_priority>100</derived_priority>
+        <description>Fires when approval is rejected for GCR - Risk to notify assignment group of related SC Task.</description>
+        <event_name>x_1040531_mobility.ritm.rejected.notify.</event_name>
+        <fired_by>Fetch rejected record for GCR-Risk - BR</fired_by>
+        <priority>100</priority>
+        <queue/>
+        <suffix>ritm.rejected.notify.task.group</suffix>
+        <sys_class_name>sysevent_register</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-19 12:03:47</sys_created_on>
+        <sys_id>cee143a1c376c3108090304d0501318f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1040531_mobility.ritm.rejected.notify.</sys_name>
+        <sys_package display_value="Mobility" source="x_1040531_mobility">094bebc683798310732b99c6feaad391</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Mobility">094bebc683798310732b99c6feaad391</sys_scope>
+        <sys_update_name>sysevent_register_cee143a1c376c3108090304d0501318f</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-19 12:03:47</sys_updated_on>
+        <table>sc_task</table>
+    </sysevent_register>
+</record_update>

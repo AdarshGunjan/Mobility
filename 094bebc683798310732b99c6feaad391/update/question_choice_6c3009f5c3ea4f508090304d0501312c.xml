@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="question_choice">
+    <question_choice action="INSERT_OR_UPDATE">
+        <inactive>false</inactive>
+        <order>400</order>
+        <published_ref/>
+        <question display_value="User Type">d6deb0b1c32e4f508090304d050131d1</question>
+        <sys_class_name>question_choice</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-07 10:59:46</sys_created_on>
+        <sys_id>6c3009f5c3ea4f508090304d0501312c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Client - Approver</sys_name>
+        <sys_package display_value="Mobility" source="x_1040531_mobility">094bebc683798310732b99c6feaad391</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Mobility">094bebc683798310732b99c6feaad391</sys_scope>
+        <sys_update_name>question_choice_6c3009f5c3ea4f508090304d0501312c</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-07 10:59:46</sys_updated_on>
+        <text>Client - Approver</text>
+        <value>client_approver</value>
+    </question_choice>
+    <fx_price action="delete_multiple" query="id=6c3009f5c3ea4f508090304d0501312c"/>
+</record_update>

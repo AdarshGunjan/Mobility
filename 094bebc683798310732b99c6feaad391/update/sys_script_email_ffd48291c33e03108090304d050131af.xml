@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_email">
+    <sys_script_email action="INSERT_OR_UPDATE">
+        <name>confirmation_on_refund_received</name>
+        <new_lines_to_html>false</new_lines_to_html>
+        <script><![CDATA[(function runMailScript( /* GlideRecord */ current, /* TemplatePrinter */ template,
+    /* Optional EmailOutbound */
+    email, /* Optional GlideRecord */ email_action,
+    /* Optional GlideRecord */
+    event) {
+
+    // Add your code here
+
+
+    var ritm = current.request_item;
+    var taxYear = ritm.variables.u_tax_year + '';
+    var country = ritm.variables.u_country.getDisplayValue() + '';
+
+    email.setSubject("Action Required: Tax refund status update - " + taxYear + " " + country);
+
+    //
+
+    var grp = new GlideRecord('sys_user_group');
+    grp.addQuery('name', 'CONTAINS', 'EY');
+    grp.addQuery('name', 'CONTAINS', ritm.variables.account.getDisplayValue());
+    grp.addQuery('name', 'CONTAINS', 'GCO');
+    grp.query();
+    if (grp.next()) {
+
+        var grMember = new GlideRecord('sys_user_grmember');
+        grMember.addQuery('group', grp.sys_id);
+        grMember.query();
+        while (grMember.next()) {
+            email.addAddress("cc", grMember.user.email.toString(), grMember.user.getDisplayValue());
+        }
+    }
+
+
+})(current, template, email, email_action, event);]]></script>
+        <sys_class_name>sys_script_email</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-18 12:58:41</sys_created_on>
+        <sys_id>ffd48291c33e03108090304d050131af</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>confirmation_on_refund_received</sys_name>
+        <sys_package display_value="Mobility" source="x_1040531_mobility">094bebc683798310732b99c6feaad391</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Mobility">094bebc683798310732b99c6feaad391</sys_scope>
+        <sys_update_name>sys_script_email_ffd48291c33e03108090304d050131af</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-18 13:07:10</sys_updated_on>
+    </sys_script_email>
+</record_update>

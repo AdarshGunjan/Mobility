@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="question_choice">
+    <question_choice action="INSERT_OR_UPDATE">
+        <inactive>false</inactive>
+        <order>300</order>
+        <published_ref/>
+        <question display_value="User Type">90b52d34c32e47508090304d05013120</question>
+        <sys_class_name>question_choice</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-04 11:16:21</sys_created_on>
+        <sys_id>cf27adf4c32e47508090304d050131e9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Country Office - Drafter, Reviewer</sys_name>
+        <sys_package display_value="Mobility" source="x_1040531_mobility">094bebc683798310732b99c6feaad391</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Mobility">094bebc683798310732b99c6feaad391</sys_scope>
+        <sys_update_name>question_choice_cf27adf4c32e47508090304d050131e9</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-04 11:16:21</sys_updated_on>
+        <text>Country Office - Drafter, Reviewer</text>
+        <value>country_office</value>
+    </question_choice>
+    <fx_price action="delete_multiple" query="id=cf27adf4c32e47508090304d050131e9"/>
+</record_update>

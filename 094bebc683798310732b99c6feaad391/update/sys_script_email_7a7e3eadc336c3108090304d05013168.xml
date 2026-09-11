@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_email">
+    <sys_script_email action="INSERT_OR_UPDATE">
+        <name>ritm_additional_comments_updatedby</name>
+        <new_lines_to_html>false</new_lines_to_html>
+        <script><![CDATA[(function runMailScript( /* GlideRecord */ current, /* TemplatePrinter */ template,
+    /* Optional EmailOutbound */
+    email, /* Optional GlideRecord */ email_action,
+    /* Optional GlideRecord */
+    event) {
+
+    // Add your code here
+
+
+    var commenter = "Unknown";
+
+    var jf = new GlideRecord('sys_journal_field');
+    jf.addQuery('element_id', current.sys_id); // RITM sys_id
+    jf.addQuery('element', 'comments'); // Additional comments
+    jf.orderByDesc('sys_created_on');
+    jf.setLimit(1);
+    jf.query();
+
+    if (jf.next()) {
+        commenter = jf.getValue('sys_created_by'); // actual user id
+
+        // Convert to full name
+        var user = new GlideRecord('sys_user');
+        user.addQuery('user_name', commenter);
+        user.setLimit(1);
+        user.query();
+        if (user.next()) {
+            commenter = user.getDisplayValue(); // full name
+        }
+    }
+
+    template.print(commenter);
+
+
+})(current, template, email, email_action, event);]]></script>
+        <sys_class_name>sys_script_email</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-19 11:48:23</sys_created_on>
+        <sys_id>7a7e3eadc336c3108090304d05013168</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>ritm_additional_comments_updatedby</sys_name>
+        <sys_package display_value="Mobility" source="x_1040531_mobility">094bebc683798310732b99c6feaad391</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Mobility">094bebc683798310732b99c6feaad391</sys_scope>
+        <sys_update_name>sys_script_email_7a7e3eadc336c3108090304d05013168</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-19 11:48:23</sys_updated_on>
+    </sys_script_email>
+</record_update>

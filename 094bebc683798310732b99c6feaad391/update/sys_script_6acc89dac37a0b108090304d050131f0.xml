@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script">
+    <sys_script action="INSERT_OR_UPDATE">
+        <abort_action>false</abort_action>
+        <access>package_private</access>
+        <action_delete>false</action_delete>
+        <action_insert>true</action_insert>
+        <action_query>false</action_query>
+        <action_update>false</action_update>
+        <active>true</active>
+        <add_message>false</add_message>
+        <advanced>true</advanced>
+        <change_fields>false</change_fields>
+        <client_callable>false</client_callable>
+        <collection>sc_req_item</collection>
+        <condition/>
+        <description/>
+        <execute_function>false</execute_function>
+        <filter_condition table="sc_req_item">commentsVALCHANGES^EQ<item endquery="false" field="comments" goto="false" newquery="false" operator="VALCHANGES" or="false" value=""/>
+            <item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/>
+        </filter_condition>
+        <is_rest>false</is_rest>
+        <message/>
+        <name>Copy Requestor Comments RITM to SCTASK</name>
+        <order>100</order>
+        <priority>100</priority>
+        <rest_method/>
+        <rest_method_text/>
+        <rest_service/>
+        <rest_service_text/>
+        <rest_variables/>
+        <role_conditions/>
+        <script><![CDATA[(function executeRule(current, previous /*null when async*/ ) {
+
+
+    // Run only when Additional Comments on the RITM are updated
+    if (!current.comments.changes())
+        return;
+
+    // Get current user
+    var userId = gs.getUserID();
+
+    // Only trigger if comment was added by Opened by OR Requested for
+    if (current.opened_by != userId && current.requested_for != userId)
+        return;
+
+    // Get the latest comment from Requestor
+    //var latestComment = current.comments.getJournalEntry(1);
+    var latestComment = current.comments.getJournalEntry(1).match(/\n.*/gm).join('').replace(/^\s*\n/gm, "");
+
+    // PROCESS ONLY IF COMMENT DID NOT ORIGINATE FROM A TASK
+    if (current.u_comment_source == 'task')
+        return; // skip recursion
+
+    // Set source flag
+    current.u_comment_source = 'ritm';
+    // CHANGE RITM STATE: Pending (-5) → Work in Progress (2)
+
+    if (current.state == '-5') {
+        current.setValue('state', '2'); // WIP
+		
+    }
+    // FUNCTION: process SCTasks for a given RITM //
+    function processTasks(ritmSysId) {
+
+        var taskGR = new GlideRecord('sc_task');
+        taskGR.addQuery('request_item', ritmSysId);
+        taskGR.addQuery('state', 'NOT IN', '3,4');
+
+        taskGR.query();
+
+        while (taskGR.next()) {
+            taskGR.u_comment_source = 'ritm'; // mark source
+            // Add Requestor's new comment to each pending task
+            taskGR.comments = latestComment;
+
+            // If ebonding enabled, skip state change
+
+            if (!taskGR.u_enable_ebonding) {
+                if (taskGR.state == -5) {
+                    taskGR.state = 2; // In Progress ONLY if ebonding = false
+
+                }
+            }
+
+            taskGR.update();
+        }
+    }
+
+
+    processTasks(current.sys_id);
+
+    //  ALSO PROCESS CHILD RITMs UNDER THIS RITM  //
+    // var childRitm = new GlideRecord('sc_req_item');
+    // childRitm.addQuery('parent', current.sys_id);
+    // childRitm.query();
+
+    // while (childRitm.next()) {
+    //     processTasks(childRitm.sys_id);
+    // }
+
+})(current, previous);]]></script>
+        <sys_class_name>sys_script</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-21 11:26:47</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>6acc89dac37a0b108090304d050131f0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Copy Requestor Comments RITM to SCTASK</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Mobility" source="x_1040531_mobility">094bebc683798310732b99c6feaad391</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Mobility">094bebc683798310732b99c6feaad391</sys_scope>
+        <sys_update_name>sys_script_6acc89dac37a0b108090304d050131f0</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-21 11:26:47</sys_updated_on>
+        <template/>
+        <when>before</when>
+    </sys_script>
+    <sys_translated_text action="delete_multiple" query="documentkey=6acc89dac37a0b108090304d050131f0"/>
+</record_update>

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_email">
+    <sys_script_email action="INSERT_OR_UPDATE">
+        <name>get_selected_app</name>
+        <new_lines_to_html>false</new_lines_to_html>
+        <script><![CDATA[(function runMailScript( /* GlideRecord */ current, /* TemplatePrinter */ template,
+    /* Optional EmailOutbound */
+    email, /* Optional GlideRecord */ email_action,
+    /* Optional GlideRecord */
+    event) {
+    /*
+     * Mail Script: get_selected_app
+     * Purpose:
+     *   Returns the application/tool name selected in the RITM so it can be
+     *   displayed in the rejection notification.
+     *
+     * Details:
+     *   - Supports two catalog items:
+     *        1. Access Management GCR  
+     *        2. Onboarding GCR         
+     *
+     *   - For Access Management GCR:
+     *       Checks checkbox variable "Global Tax Platform (GTP)".
+     *
+     *   - For Onboarding GCR:
+     *       Reads display value of the select-box variable "application_name".
+     */
+
+
+    // Add your code here
+    var ritm = current.sysapproval; // RITM linked to this approval
+    if (!ritm)
+        return "";
+
+    var tools = [];
+
+
+    // Application name (checkbox variable) from Access Management GCR 
+    if (ritm.variables.global_tax_platform_gtp == 'true')
+        tools.push("Global Tax Platform (GTP)");
+
+    //Fetching application name from Onboarding GCR
+    if (ritm.variables.application_name)
+        tools.push(ritm.variables.application_name.getDisplayValue());
+    if (tools.length === 0) {
+        template.print("Your request has been rejected"); // For catalogs not having application name.
+    } else {
+        template.print("Your request for application: " + tools.join(", ") + " has been rejected");
+    }
+
+})(current, template, email, email_action, event);]]></script>
+        <sys_class_name>sys_script_email</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-19 11:58:43</sys_created_on>
+        <sys_id>bab0cba1c376c3108090304d050131dd</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>get_selected_app</sys_name>
+        <sys_package display_value="Mobility" source="x_1040531_mobility">094bebc683798310732b99c6feaad391</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Mobility">094bebc683798310732b99c6feaad391</sys_scope>
+        <sys_update_name>sys_script_email_bab0cba1c376c3108090304d050131dd</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-19 11:58:43</sys_updated_on>
+    </sys_script_email>
+</record_update>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_email">
+    <sys_script_email action="INSERT_OR_UPDATE">
+        <name>mobility_tax_payment_task2_closure_notify</name>
+        <new_lines_to_html>false</new_lines_to_html>
+        <script><![CDATA[(function runMailScript(/* GlideRecord */ current, /* TemplatePrinter */ template,
+          /* Optional EmailOutbound */ email, /* Optional GlideRecord */ email_action,
+          /* Optional GlideRecord */ event) {
+
+          // Add your code here
+		  email.setSubject('Reminder: Tax Payment Due – ' + current.request_item.variables.u_employee_name + ' – Due ' + current.request_item.variables.payment_due_date);
+
+    var grp = new GlideRecord('sys_user_group');
+    grp.addQuery('name', 'CONTAINS', 'EY');
+    grp.addQuery('name', 'CONTAINS', current.request_item.variables.account.getDisplayValue());
+    grp.addQuery('name', 'CONTAINS', 'GCO');
+    grp.query();
+    if (grp.next()) {
+
+        var grMember = new GlideRecord('sys_user_grmember');
+        grMember.addQuery('group', grp.sys_id);
+        grMember.query();
+        while (grMember.next()) {
+            email.addAddress("cc", grMember.user.email.toString(), grMember.user.getDisplayValue());
+        }
+    }
+
+})(current, template, email, email_action, event);]]></script>
+        <sys_class_name>sys_script_email</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-18 12:54:23</sys_created_on>
+        <sys_id>05f34695c33e03108090304d050131be</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>mobility_tax_payment_task2_closure_notify</sys_name>
+        <sys_package display_value="Mobility" source="x_1040531_mobility">094bebc683798310732b99c6feaad391</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Mobility">094bebc683798310732b99c6feaad391</sys_scope>
+        <sys_update_name>sys_script_email_05f34695c33e03108090304d050131be</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-18 12:54:23</sys_updated_on>
+    </sys_script_email>
+</record_update>
